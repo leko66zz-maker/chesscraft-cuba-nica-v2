@@ -7,7 +7,7 @@
 [Result "1-0"]
 [Annotator "Arkhos Chess Magazine"]
 
-1. e4 e5 2. Nf3 Nc6 3. d4 d6 4. Nc3 Nf6 5. Bb5 Bd7 6. O-O Be7 7. Re1 exd4 8. Nxd4 Nxd4 9. Qxd4 Bxb5 10. Nxb5 O-O 11. Qc3 c6 12. Nd4 Nd7 13. Nf5 Bf6 14. Qg3 Ne5 15. Bf4 Qc7 16. Rad1 Rad8 17. Rxd6 Rxd6 18. Bxe5 Rd1 ( 18... Qa5 19. Bc3 Bxc3 20. bxc3 ) 19. Rxd1 Bxe5 20. Nh6+ Kh8 21. Qxe5 Qxe5 22. Nxf7+ 1-0
+{ La oficina del jefe. Ruta del caballo: b1–c3–b5–d4–f5 } 1. e4 e5 2. Nf3 Nc6 3. d4 d6 4. Nc3 Nf6 5. Bb5 Bd7 6. O-O Be7 7. Re1 exd4 8. Nxd4 Nxd4 9. Qxd4 Bxb5 10. Nxb5 O-O 11. Qc3 c6 12. Nd4 { Una retirada que es un avance: desde d4 el caballo alcanza f5. } 12... Nd7 13. Nf5 { El caballo llega a su oficina; la dama se colocará a su lado. } 13... Bf6 14. Qg3 { Dama y caballo, juntos contra g7. } 14... Ne5 15. Bf4 Qc7 16. Rad1 Rad8 17. Rxd6 { Abre líneas, pero no fuerza la victoria. } 17... Rxd6 18. Bxe5 Rd1 { Error decisivo; 18…Da5 mantenía la igualdad. } ( 18... Qa5 { Era mejor 18…Da5, con igualdad. } 19. Bc3 Bxc3 20. bxc3 ) 19. Rxd1 Bxe5 20. Nh6+ { El caballo sale de f5 con jaque. } 20... Kh8 21. Qxe5 Qxe5 22. Nxf7+ { Jaque y ataque a la dama. Las negras abandonaron: si 22…Txf7, 23.Td8+ De8 24.Txe8+ Tf8 25.Txf8#. } 1-0
 
 [Event "Campeonato del Mundo · partida 8"]
 [Site "Londres"]
@@ -18,7 +18,7 @@
 [Result "1-0"]
 [Annotator "Arkhos Chess Magazine"]
 
-1. d4 d5 2. c4 e6 3. Nc3 Be7 4. cxd5 exd5 5. Bf4 Nf6 6. e3 O-O 7. Bd3 c5 8. Nf3 Nc6 9. O-O Bg4 10. dxc5 Bxc5 11. h3 Bxf3 12. Qxf3 d4 13. Ne4 Be7 14. Rad1 Qa5 15. Ng3 dxe3 16. fxe3 Qxa2 17. Nf5 Qe6 18. Bh6 Ne8 19. Qh5 g6 20. Qg4 Ne5 21. Qg3 Bf6 22. Bb5 Ng7 23. Bxg7 Bxg7 24. Rd6 Qb3 25. Nxg7 Qxb5 26. Nf5 Rad8 27. Rf6 Rd2 28. Qg5 Qxb2 29. Kh1 Kh8 30. Nd4 Rxd4 31. Qxe5 1-0
+{ La oficina del jefe. Ruta del caballo: b1–c3–e4–g3–f5 } 1. d4 d5 2. c4 e6 3. Nc3 Be7 4. cxd5 exd5 5. Bf4 Nf6 6. e3 O-O 7. Bd3 c5 8. Nf3 Nc6 9. O-O Bg4 10. dxc5 Bxc5 11. h3 Bxf3 12. Qxf3 d4 13. Ne4 { Comienza el viaje. } 13... Be7 14. Rad1 Qa5 15. Ng3 { La casilla de paso. } 15... dxe3 16. fxe3 Qxa2 { Karpov gana un peón… } 17. Nf5 { …y Kasparov instala el caballo. } 17... Qe6 18. Bh6 Ne8 19. Qh5 g6 20. Qg4 Ne5 21. Qg3 Bf6 22. Bb5 Ng7 23. Bxg7 Bxg7 24. Rd6 { La torre se suma por la sexta fila. } 24... Qb3 25. Nxg7 { El caballo captura en g7… } 25... Qxb5 26. Nf5 { …y regresa a su oficina. } 26... Rad8 27. Rf6 Rd2 28. Qg5 Qxb2 29. Kh1 Kh8 30. Nd4 { El caballo deja su puesto para desviar la torre. } 30... Rxd4 31. Qxe5 { Karpov perdió por tiempo. } 1-0
 
 [Event "URS-ch24 Semifinal"]
 [Site "Tbilisi"]
@@ -29,7 +29,7 @@
 [Result "1-0"]
 [Annotator "Arkhos Chess Magazine"]
 
-1. c4 Nf6 2. Nc3 g6 3. d4 Bg7 4. e4 d6 5. f3 O-O 6. Bg5 c6 7. Qd2 a6 8. Bd3 Nbd7 9. Nge2 b5 10. O-O e5 11. d5 b4 12. Na4 c5 13. g4 Qa5 14. b3 Qc7 15. Ng3 a5 16. Nb2 Nb6 17. a4 Ne8 18. Rae1 Bf6 19. Bh6 Ng7 20. Re2 Qd8 21. Rg2 Ra7 22. Kh1 Bh4 23. Bxg7 Kxg7 24. Nf5+ Kg8 25. Qh6 Bf6 26. Rfg1 Bh8 27. Nd1 f6 28. Nde3 Bg7 29. Nxg7 Rxg7 30. Nf5 Rgf7 31. g5 Qc7 32. h4 fxg5 33. Rxg5 Rf6 34. Rxg6+ hxg6 35. Rxg6+ Rxg6 36. Qxg6+ Kh8 37. Qh6+ Kg8 38. Qg5+ Kh8 39. Ne7 1-0
+{ La oficina del jefe. Ruta del caballo: b1–c3–a4–b2–d1–e3–f5 } 1. c4 Nf6 2. Nc3 g6 3. d4 Bg7 4. e4 d6 5. f3 O-O 6. Bg5 c6 7. Qd2 a6 8. Bd3 Nbd7 9. Nge2 b5 10. O-O e5 11. d5 b4 12. Na4 c5 13. g4 Qa5 14. b3 Qc7 15. Ng3 a5 16. Nb2 Nb6 17. a4 Ne8 18. Rae1 Bf6 19. Bh6 Ng7 20. Re2 Qd8 21. Rg2 Ra7 22. Kh1 Bh4 23. Bxg7 Kxg7 24. Nf5+ { El otro caballo ocupa f5 primero. } 24... Kg8 25. Qh6 Bf6 26. Rfg1 Bh8 27. Nd1 { Empieza el largo viaje del segundo caballo. } 27... f6 28. Nde3 Bg7 29. Nxg7 { El primer caballo se cambia… } 29... Rxg7 30. Nf5 { …y el segundo toma el relevo en la oficina. } 30... Rgf7 31. g5 Qc7 32. h4 fxg5 33. Rxg5 Rf6 34. Rxg6+ { Primera torre entregada. } 34... hxg6 35. Rxg6+ { Segunda torre. } 35... Rxg6 36. Qxg6+ Kh8 37. Qh6+ Kg8 38. Qg5+ Kh8 39. Ne7 { El caballo prepara Cg6+. Las negras abandonaron. } 1-0
 
 [Event "Budapest"]
 [Site "Budapest"]
@@ -40,7 +40,7 @@
 [Result "1-0"]
 [Annotator "Arkhos Chess Magazine"]
 
-1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. c3 Bd7 6. d4 Nf6 7. Nbd2 Be7 8. O-O O-O 9. Re1 exd4 10. cxd4 Nb4 11. Bxd7 Qxd7 12. Nf1 d5 13. Ne5 Qe6 14. a3 Nc6 15. Nxc6 Qxc6 16. e5 Ne8 17. Ne3 Qd7 18. Qf3 c6 19. Nf5 Kh8 20. Bd2 Rg8 21. Rac1 Nc7 22. Rc3 Rge8 23. Qf4 Bf8 24. Rh3 Re6 25. Ree3 h6 26. Bb4 g5 27. Qxg5 Rg6 28. Qh5 Ne6 29. Bxf8 Nf4 30. Bg7+ Kg8 31. Nxh6+ Kxg7 32. Nf5+ Kf8 33. Qh8+ 1-0
+{ La oficina del jefe. Ruta del caballo: b1–d2–f1–e3–f5 } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. c3 Bd7 6. d4 Nf6 7. Nbd2 Be7 8. O-O O-O 9. Re1 exd4 10. cxd4 Nb4 11. Bxd7 Qxd7 12. Nf1 { Primera estación de la ruta clásica. } 12... d5 13. Ne5 Qe6 14. a3 Nc6 15. Nxc6 Qxc6 16. e5 Ne8 17. Ne3 { Segunda estación. } 17... Qd7 18. Qf3 c6 19. Nf5 { El caballo en su oficina. } 19... Kh8 20. Bd2 Rg8 21. Rac1 Nc7 22. Rc3 { Las torres llegarán por la tercera fila. } 22... Rge8 23. Qf4 Bf8 24. Rh3 Re6 25. Ree3 { Dos torres frente al enroque. } 25... h6 26. Bb4 g5 27. Qxg5 Rg6 28. Qh5 Ne6 29. Bxf8 Nf4 30. Bg7+ { Empieza la combinación. } 30... Kg8 31. Nxh6+ { El caballo sale de f5… } 31... Kxg7 32. Nf5+ { …y vuelve con jaque. } 32... Kf8 33. Qh8+ { Las negras abandonaron. } 1-0
 
 [Event "45th Olympiad 2024"]
 [Site "Budapest HUN"]
@@ -51,7 +51,7 @@
 [Result "0-1"]
 [Annotator "Arkhos Chess Magazine"]
 
-1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be3 e5 7. Nf3 Qc7 8. a4 Be6 9. Ng5 Bc4 10. Bxc4 Qxc4 11. a5 Nbd7 12. Ra4 Qc6 13. Qd3 Rc8 14. Nf3 Be7 15. Nd2 O-O 16. O-O Rfd8 17. Rc4 Nc5 18. Bxc5 dxc5 19. Qe2 Qe6 20. Nb3 Rc6 21. Na4 Nh5 22. Re1 Nf4 23. Qf1 Qg4 24. f3 Qh4 25. g3 Rg6 26. Naxc5 Rxg3+ 0-1
+{ La oficina del jefe. Ruta del caballo: g8–f6–h5–f4 } 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be3 e5 7. Nf3 Qc7 8. a4 Be6 9. Ng5 Bc4 10. Bxc4 Qxc4 11. a5 Nbd7 12. Ra4 Qc6 13. Qd3 Rc8 14. Nf3 Be7 15. Nd2 O-O 16. O-O Rfd8 17. Rc4 Nc5 18. Bxc5 dxc5 19. Qe2 Qe6 20. Nb3 Rc6 21. Na4 Nh5 { Camino de f4. } 22. Re1 Nf4 { El caballo negro en su oficina. } 23. Qf1 Qg4 { La dama se acerca. } 24. f3 Qh4 25. g3 Rg6 { La torre por la sexta fila. } 26. Naxc5 { Un peón lejos del rey: error decisivo. } 26... Rxg3+ { Las blancas abandonaron. } 0-1
 
 [Event "II Open"]
 [Site "Ubeda ESP"]
@@ -62,4 +62,4 @@
 [Result "1-0"]
 [Annotator "Arkhos Chess Magazine"]
 
-1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 a6 5. Bd3 Nf6 6. O-O d6 7. c4 Be7 8. Nc3 O-O 9. Kh1 Nbd7 10. f4 g6 11. Qe2 e5 12. Nf3 exf4 13. Bxf4 Re8 14. Rad1 Nh5 15. Be3 b6 16. Nd5 Nhf6 17. Bb1 Nxd5 18. exd5 Bf6 19. Qf2 Rf8 20. Nd4 Bg7 21. Nc6 Qc7 22. Rde1 Bb7 23. Ne7+ Kh8 24. Nf5 f6 25. Nxg7 Kxg7 26. Bh6+ Kxh6 27. Qh4+ Kg7 28. Re7+ Rf7 29. Rxf7+ Kxf7 30. Qxh7+ Ke8 31. Bxg6+ Kd8 32. Qg8+ Ke7 33. Qf7+ 1-0
+{ La oficina del jefe. Ruta del caballo: g1–f3–d4–f3–d4–c6–e7–f5 } 1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 a6 5. Bd3 Nf6 6. O-O d6 7. c4 Be7 8. Nc3 O-O 9. Kh1 Nbd7 10. f4 g6 11. Qe2 e5 12. Nf3 exf4 13. Bxf4 Re8 14. Rad1 Nh5 15. Be3 b6 16. Nd5 Nhf6 17. Bb1 Nxd5 18. exd5 Bf6 19. Qf2 Rf8 20. Nd4 { El caballo vuelve a d4 para buscar una ruta nueva. } 20... Bg7 21. Nc6 { Primera casilla de paso. } 21... Qc7 22. Rde1 Bb7 23. Ne7+ { Con jaque, sin perder tiempo. } 23... Kh8 24. Nf5 { Llega a la oficina. } 24... f6 { Debilita aún más el enroque; era mejor 24…Ae5. } 25. Nxg7 { Primera entrega. } 25... Kxg7 26. Bh6+ { Segunda entrega. } 26... Kxh6 27. Qh4+ Kg7 28. Re7+ Rf7 29. Rxf7+ Kxf7 30. Qxh7+ Ke8 31. Bxg6+ { El alfil de b1 se suma a la caza. } 31... Kd8 32. Qg8+ Ke7 33. Qf7+ { Las negras abandonaron. } 1-0
