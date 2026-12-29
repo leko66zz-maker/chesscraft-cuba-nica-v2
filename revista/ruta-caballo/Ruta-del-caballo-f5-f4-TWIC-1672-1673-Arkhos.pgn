@@ -1,0 +1,222 @@
+[Event "Total Chess Pilot KO 1"]
+[Site "Budapest HUN"]
+[Date "2026.11.20"]
+[Round "2.52"]
+[White "Vachier Lagrave,M"]
+[Black "Caruana,F"]
+[Result "1-0"]
+[WhiteElo "2707"]
+[BlackElo "2783"]
+[ECO "C72"]
+[TimeControl "180+2"]
+[Annotator "Arkhos Chess Magazine"]
+
+{ Ruta del caballo a f5 · Modelo 1 (blitz). Juegan con el caballo las blancas. Recorrido completo del caballo: b1–d2–f1–g3–f5. Evaluación del motor Arkhos al iniciar la maniobra: +0,1. } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. O-O Bd7 6. c3 Nge7 7. d4 Ng6 8. Be3 Be7 9. Nbd2 { Este es el caballo que seguiremos: sale de b1. } 9... O-O 10. Re1 exd4 11. cxd4 Nb4 12. Bxd7 Qxd7 13. Nf1 d5 14. e5 f5 15. exf6 Bxf6 16. Qb3 Nc6 17. Rac1 Nd8 18. Ng3 { Paso de la maniobra: el caballo va de f1 a g3 camino de f5. } 18... c6 19. Bg5 Bxg5 20. Nxg5 h6 21. Qc2 Qd6 22. Nf5 $1 { El caballo llega a f5, su «oficina» frente al enroque rival. Desde aquí presiona g7, h6, d6 y e7. Motor Arkhos: +3,7 (la mejor jugada). } 22... Rxf5 23. Qxf5 hxg5 24. Re8+ { Con el caballo instalado, el resto de las piezas entra en el ataque contra el rey. } 24... Nf8 25. Rce1 Qf6 26. Qxf6 gxf6 27. R1e7 b6 28. Rd7 { Aquí terminó la partida: 1-0. } 1-0
+
+[Event "Total Chess Pilot KO 6"]
+[Site "Budapest HUN"]
+[Date "2026.11.19"]
+[Round "2.61"]
+[White "Abdusattorov,Nodirbek"]
+[Black "Vaishali,Rameshbabu"]
+[Result "1-0"]
+[WhiteElo "2772"]
+[BlackElo "2452"]
+[ECO "D45"]
+[TimeControl "900+10"]
+[Annotator "Arkhos Chess Magazine"]
+
+{ Ruta del caballo a f5 · Modelo 2 (rápidas). Juegan con el caballo las blancas. Recorrido completo del caballo: b1–c3–e2–d4–f5. Evaluación del motor Arkhos al iniciar la maniobra: +0,4. } 1. d4 d5 2. c4 e6 3. Nc3 { Este es el caballo que seguiremos: sale de b1. } 3... c6 4. e3 Nf6 5. Nf3 Nbd7 6. Qc2 Bd6 7. Be2 O-O 8. O-O dxc4 9. Bxc4 e5 10. Bb3 h6 11. h3 Re8 12. a4 a5 13. dxe5 Nxe5 14. Nd4 Bc5 15. Nce2 { Paso de la maniobra: el caballo va de c3 a e2 camino de f5. } 15... Qb6 16. Bd2 Nd5 17. Rac1 Bxd4 18. Nxd4 { Paso de la maniobra: el caballo va de e2 a d4 camino de f5. } 18... Nb4 19. Bxb4 Qxb4 20. Rfd1 Nd7 21. Nf5 { El caballo llega a f5, su «oficina» frente al enroque rival. Desde aquí presiona g7, h6, d6 y e7. Motor Arkhos: +1,4. } 21... Nf8 22. Rd4 Qb6 23. Bxf7+ { Con el caballo instalado, el resto de las piezas entra en el ataque contra el rey. } 23... Kxf7 24. Nd6+ { El caballo de la maniobra salta desde su oficina y da jaque. } 24... Ke7 25. Qe4+ Be6 26. Qh4+ g5 27. Qxh6 Qxd4 28. exd4 Kxd6 29. Re1 Kc7 30. Qxg5 Bd5 31. Re7+ Kb6 32. Re5 Nd7 33. Rxe8 Rxe8 34. f3 Nf8 35. h4 Ne6 36. Qe5 Rg8 37. Kf2 Rf8 38. h5 Nf4 39. Qd6 Rf7 40. h6 Ne6 41. Qh2 Ng5 42. Qh4 Ne4+ 43. Ke3 Nf6 44. g4 Nh7 45. f4 Nf8 46. f5 Nh7 47. Kf4 Kc7 48. g5 Be6 49. g6 Rxf5+ 50. Ke3 Ng5 51. h7 Rf3+ 52. Kd2 { Aquí terminó la partida: 1-0. } 1-0
+
+[Event "TCh-AUT 2026-27"]
+[Site "Austria AUT"]
+[Date "2026.11.25"]
+[Round "1.1"]
+[White "Kadric,D"]
+[Black "Lehner,O"]
+[Result "1-0"]
+[WhiteElo "2535"]
+[BlackElo "2382"]
+[ECO "C50"]
+[Annotator "Arkhos Chess Magazine"]
+
+{ Ruta del caballo a f5 · Modelo 3 (clásico). Juegan con el caballo las blancas. Recorrido completo del caballo: b1–d2–f1–g3–f5. Evaluación del motor Arkhos al iniciar la maniobra: +0,1. } 1. e4 e5 2. Bc4 Nf6 3. d3 Nc6 4. Nf3 Bc5 5. O-O d6 6. c3 a5 7. Re1 Ba7 8. Bb3 O-O 9. h3 h6 10. Nbd2 { Este es el caballo que seguiremos: sale de b1. } 10... Be6 11. Bc2 Re8 12. Nf1 { Paso de la maniobra: el caballo va de d2 a f1 camino de f5. } 12... d5 13. exd5 Qxd5 14. Ng3 { Paso de la maniobra: el caballo va de f1 a g3 camino de f5. } 14... Rad8 15. a3 Qd6 16. Bd2 Bd5 17. b4 b5 18. Nf5 $1 { El caballo llega a f5, su «oficina» frente al enroque rival. Desde aquí presiona g7, h6, d6 y e7. Motor Arkhos: +0,1 (la mejor jugada). } 18... Qd7 19. N3h4 e4 20. d4 a4 21. Qc1 Ne7 22. Nxg7 { El caballo de la maniobra salta desde su oficina con captura. } 22... Kxg7 23. Bxh6+ { Con el caballo instalado, el resto de las piezas entra en el ataque contra el rey. } 23... Kh7 24. Qg5 Rg8 25. Qxf6 Qd6 26. Bg5 Ng6 27. Qxd6 Rxd6 28. Bxe4 Bxe4 29. Rxe4 Rd5 30. Bd2 { Aquí terminó la partida: 1-0. } 1-0
+
+[Event "35th TCh-CRO Div 1a 2026"]
+[Site "Petrcane CRO"]
+[Date "2026.11.23"]
+[Round "3.2"]
+[White "Brkic,A"]
+[Black "Radovanovic,Nik"]
+[Result "1-0"]
+[WhiteElo "2605"]
+[BlackElo "2397"]
+[ECO "C64"]
+[Annotator "Arkhos Chess Magazine"]
+
+{ Ruta del caballo a f5 · Modelo 4 (clásico). Juegan con el caballo las blancas. Recorrido completo del caballo: b1–d2–f1–g3–f5. Evaluación del motor Arkhos al iniciar la maniobra: +0,4. } 1. e4 e5 2. Nf3 Nc6 3. Bb5 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. h3 Ne7 8. d4 Bb6 9. Bd3 Ng6 10. Nbd2 { Este es el caballo que seguiremos: sale de b1. } 10... c6 11. Re1 h6 12. Nf1 { Paso de la maniobra: el caballo va de d2 a f1 camino de f5. } 12... Be6 13. Ng3 { Paso de la maniobra: el caballo va de f1 a g3 camino de f5. } 13... Re8 14. Be3 Qc7 15. Qd2 Rad8 16. a4 a5 17. Nf5 { El caballo llega a f5, su «oficina» frente al enroque rival. Desde aquí presiona g7, h6, d6 y e7. Motor Arkhos: +0,5. } 17... Bxf5 18. exf5 Nf8 19. Bxh6 N8h7 20. g4 gxh6 21. Qxh6 e4 22. g5 Qe7 23. Kh1 d5 24. Rg1 Kh8 25. g6 fxg6 26. Ne5 Rg8 27. fxg6 Rg7 28. gxh7 Nxh7 29. Rxg7 Qxg7 30. Rg1 { Aquí terminó la partida: 1-0. } 1-0
+
+[Event "16th LCC Masters 2026"]
+[Site "London ENG"]
+[Date "2026.11.28"]
+[Round "4.3"]
+[White "Adams,Mi"]
+[Black "Samunenkov,Ihor"]
+[Result "0-1"]
+[WhiteElo "2597"]
+[BlackElo "2610"]
+[ECO "C50"]
+[TimeControl "40/5400+30:1800+30"]
+[Annotator "Arkhos Chess Magazine"]
+
+{ Ruta del caballo a f4 · Modelo 5 (clásico). Juegan con el caballo las negras. Recorrido completo del caballo: g8–e7–d5–f4. Evaluación del motor Arkhos al iniciar la maniobra: -0,0. } 1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. Nc3 d6 5. Na4 Qf6 6. Nxc5 dxc5 7. d3 Nge7 { Este es el caballo que seguiremos: sale de g8. } 8. Be3 b6 9. Nd2 Be6 10. O-O O-O 11. Qh5 Bxc4 12. Nxc4 Qe6 13. b3 f5 14. exf5 Rxf5 15. Qg4 Nd5 { Paso de la maniobra: el caballo va de e7 a d5 camino de f4. } 16. a4 h5 17. Qe2 Nd4 18. Bxd4 cxd4 19. f3 Nf4 $1 { El caballo llega a f4, su «oficina» frente al enroque rival. Desde aquí presiona g2, h3, d3 y e2. Motor Arkhos: -0,9. } 20. Qe4 Raf8 21. Kh1 h4 22. Rae1 Rg5 23. Rf2 Rff5 24. Rg1 Qh6 25. Nd2 c6 26. Qe1 Nh5 27. Rgf1 Ng3+ 28. Kg1 Rg6 29. Ne4 Nxf1 30. Kxf1 Qf4 31. Kg1 h3 32. g3 Qe3 33. Qd1 a5 34. Kf1 b5 35. f4 exf4 36. g4 Re5 37. Rf3 Rxe4 38. Rxe3 Rxe3 39. b4 f3 40. bxa5 Rf6 41. g5 Rf8 42. axb5 cxb5 { Aquí terminó la partida: 0-1. } 0-1
+
+[Event "US Chess Masters 2026"]
+[Site "Charlotte USA"]
+[Date "2026.11.26"]
+[Round "3.3"]
+[White "Kunka,Harshid"]
+[Black "Gorshtein,Ido"]
+[Result "0-1"]
+[WhiteElo "2453"]
+[BlackElo "2555"]
+[ECO "B35"]
+[TimeControl "80+30"]
+[Annotator "Arkhos Chess Magazine"]
+
+{ Ruta del caballo a f4 · Modelo 6 (clásico). Juegan con el caballo las negras. Recorrido completo del caballo: g8–f6–h5–f4. Evaluación del motor Arkhos al iniciar la maniobra: +0,6. } 1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. Nc3 Bg7 6. Be3 Nf6 { Este es el caballo que seguiremos: sale de g8. } 7. Bc4 O-O 8. Bb3 d5 9. exd5 Na5 10. h3 Nxb3 11. Nxb3 b6 12. O-O Bb7 13. d6 exd6 14. Bd4 Qd7 15. a4 Rfe8 16. Qd2 Bc6 17. Rfd1 Qf5 18. f3 Re7 19. Bf2 Nh5 { Paso de la maniobra: el caballo va de f6 a h5 camino de f4. } 20. Nd4 Bxd4 21. Bxd4 Nf4 { El caballo llega a f4, su «oficina» frente al enroque rival. Desde aquí presiona g2, h3, d3 y e2. Motor Arkhos: +0,3. } 22. Qf2 Rae8 23. Rd2 g5 24. Rad1 Re6 25. Qg3 h5 26. Bf2 h4 27. Qg4 Qxg4 28. hxg4 h3 29. Bg3 Nxg2 30. Rf2 Re3 31. Kh2 Rxf3 32. Rxd6 Ne3 33. Kxh3 Kg7 34. Rxf3 Rh8+ 35. Bh4 Bxf3 36. Kg3 Bxg4 { Aquí terminó la partida: 0-1. } 0-1
+
+[Event "Total Chess Pilot KO 5"]
+[Site "Budapest HUN"]
+[Date "2026.11.19"]
+[Round "2.31"]
+[White "Hong,Andrew"]
+[Black "Assaubayeva,Bibisara"]
+[Result "1-0"]
+[WhiteElo "2609"]
+[BlackElo "2532"]
+[ECO "B52"]
+[TimeControl "2700+30"]
+[Annotator "Arkhos Chess Magazine"]
+
+{ Ruta del caballo a f5 · Modelo 7 (rápidas). Juegan con el caballo las blancas. Recorrido completo del caballo: b1–a3–c4–e3–g4–e3–f5. Evaluación del motor Arkhos al iniciar la maniobra: +0,5. } 1. e4 c5 2. Nf3 d6 3. Bb5+ Bd7 4. Bxd7+ Nxd7 5. O-O e6 6. Qe2 Be7 7. b3 Bf6 8. c3 Ne7 9. d4 Qc7 10. Na3 { Este es el caballo que seguiremos: sale de b1. } 10... a6 11. Nc4 cxd4 12. Ba3 Nc8 13. cxd4 b5 14. Ne3 Qb7 15. Ng4 { Paso de la maniobra: el caballo va de e3 a g4 camino de f5. } 15... Be7 16. d5 exd5 17. exd5 Qxd5 18. Ne3 { Paso de la maniobra: el caballo va de g4 a e3 camino de f5. } 18... Qe4 19. Nd2 Qe6 20. Qf3 Rb8 21. Nf5 $1 { El caballo llega a f5, su «oficina» frente al enroque rival. Desde aquí presiona g7, h6, d6 y e7. Motor Arkhos: +0,9 (la mejor jugada). } 21... O-O 22. Rae1 Ne5 23. Qh3 g6 24. Nxe7+ { El caballo de la maniobra salta desde su oficina, captura y da jaque. } 24... Qxe7 25. f4 Qa7+ 26. Kh1 Qd4 27. fxe5 Qxd2 28. Bc1 Qc2 29. Bh6 Re8 30. Qd7 Ne7 31. exd6 Qd3 32. Rd1 { Aquí terminó la partida: 1-0. } 1-0
+
+[Event "Speed Chess en línea 2026"]
+[Site "Internet"]
+[Date "2026.11.16"]
+[Round "1.4"]
+[White "Erdogmus,Yagiz Kaan"]
+[Black "Nakamura,Hi"]
+[Result "1-0"]
+[WhiteElo "2719"]
+[BlackElo "2792"]
+[ECO "C46"]
+[TimeControl "300+1"]
+[Annotator "Arkhos Chess Magazine"]
+
+{ Ruta del caballo a f5 · Modelo 8 (blitz). Juegan con el caballo las blancas. Recorrido completo del caballo: b1–c3–e2–g3–f5. Evaluación del motor Arkhos al iniciar la maniobra: +0,1. } 1. e4 e5 2. Nf3 Nc6 3. Nc3 { Este es el caballo que seguiremos: sale de b1. } 3... Nf6 4. h3 d5 5. Bb5 d4 6. Ne2 { Paso de la maniobra: el caballo va de c3 a e2 camino de f5. } 6... Qd6 7. O-O Nd7 8. c3 dxc3 9. bxc3 a6 10. Ba4 Qg6 11. Ng3 { Paso de la maniobra: el caballo va de e2 a g3 camino de f5. } 11... Bd6 12. d4 O-O 13. Nf5 { El caballo llega a f5, su «oficina» frente al enroque rival. Desde aquí presiona g7, h6, d6 y e7. Motor Arkhos: +2,2. } 13... f6 14. N3h4 Qe8 15. Qg4 g6 16. Bh6 Na5 17. Nxd6 { El caballo de la maniobra salta desde su oficina con captura. } 17... cxd6 18. Bxf8 Nxf8 19. Bxe8 Bxg4 20. hxg4 Rxe8 21. Rfd1 Rc8 22. Nf3 Nc4 23. a4 Ne6 24. Rab1 Rc7 25. Rb4 Kg7 26. Nd2 Na5 27. Nb3 Nc4 28. Nd2 Na5 29. Rb6 exd4 30. cxd4 Nxd4 31. Rxd6 Nac6 32. Nc4 Ne2+ 33. Kh2 Nb8 34. Ne3 Re7 35. Rd8 Nc6 36. R8d7 Kf7 37. Rxe7+ Kxe7 38. Rb1 Nc3 39. Rxb7+ Ke6 40. Rb6 Kd7 41. Rxa6 Nxe4 42. Nd5 Nxf2 43. Nxf6+ Kc7 44. Ra8 h5 45. gxh5 gxh5 46. Nxh5 Ng4+ 47. Kg3 Nge5 48. Nf4 Nb4 49. Re8 Nec6 50. Re4 Na6 51. Kh4 Kd6 52. Re6+ Kd7 53. Re3 Nc5 54. g4 Nxa4 55. g5 Ne7 56. Kg4 Nc5 57. g6 Ng8 58. Kg5 Nb7 59. Nh5 Nc5 60. Nf6+ { Aquí terminó la partida: 1-0. } 1-0
+
+[Event "Total Chess Pilot KO 6"]
+[Site "Budapest HUN"]
+[Date "2026.11.17"]
+[Round "1.12"]
+[White "Abdusattorov,Nodirbek"]
+[Black "Praggnanandhaa,R"]
+[Result "1-0"]
+[WhiteElo "2772"]
+[BlackElo "2763"]
+[ECO "C46"]
+[TimeControl "180+2"]
+[Annotator "Arkhos Chess Magazine"]
+
+{ Ruta del caballo a f5 · Modelo 9 (blitz). Juegan con el caballo las blancas. Recorrido completo del caballo: g1–f3–h4–f5. Evaluación del motor Arkhos al iniciar la maniobra: +0,4. } 1. e4 e5 2. Nf3 { Este es el caballo que seguiremos: sale de g1. } 2... Nc6 3. Nc3 Nf6 4. h3 Bb4 5. Bd3 O-O 6. O-O Bxc3 7. dxc3 d6 8. Re1 Ne7 9. Nh4 { Paso de la maniobra: el caballo va de f3 a h4 camino de f5. } 9... Ng6 10. Nf5 $1 { El caballo llega a f5, su «oficina» frente al enroque rival. Desde aquí presiona g7, h6, d6 y e7. Motor Arkhos: +0,1 (la mejor jugada). } 10... d5 11. Ng3 h6 12. exd5 Qxd5 13. Bxg6 Qxd1 14. Bxf7+ { Con el caballo instalado, el resto de las piezas entra en el ataque contra el rey. } 14... Rxf7 15. Rxd1 Bd7 16. b3 Bc6 17. Be3 Nd5 18. c4 Nxe3 19. fxe3 Rf6 20. Rd2 a5 21. a4 Kf7 22. Ne2 Ke6 23. Nc3 Raf8 24. Rad1 h5 25. Rd8 h4 26. Rxf8 Rxf8 27. Rd2 g5 28. e4 b6 29. Nd5 Rf7 30. Rf2 Rxf2 31. Kxf2 Kd6 32. Kf3 Bd7 33. Nf6 Bc8 34. Nh7 Kc5 35. c3 c6 36. Nxg5 b5 37. cxb5 cxb5 38. axb5 Kxb5 39. Ke3 Kc5 40. Kd2 Bb7 41. Kc2 Bc6 42. Kd3 Bb7 43. Nf3 Ba6+ 44. Kd2 Bf1 45. Nxh4 Kb5 46. Nf3 Bxg2 47. Ng5 Kc5 48. h4 { Aquí terminó la partida: 1-0. } 1-0
+
+[Event "1st 3-0 Thu 26th Nov 2026"]
+[Site "Internet"]
+[Date "2026.11.26"]
+[Round "9"]
+[White "Makarian,Rudik"]
+[Black "Moosavifar,Seyed Abolfazl"]
+[Result "1-0"]
+[WhiteElo "2544"]
+[BlackElo "2419"]
+[ECO "E10"]
+[TimeControl "180"]
+[Annotator "Arkhos Chess Magazine"]
+
+{ Ruta del caballo a f5 · Modelo 10 (blitz). Juegan con el caballo las blancas. Recorrido completo del caballo: g1–f3–d4–f5. Evaluación del motor Arkhos al iniciar la maniobra: +0,6. } 1. d4 Nf6 2. c4 e6 3. Nf3 { Este es el caballo que seguiremos: sale de g1. } 3... d5 4. g3 Bb4+ 5. Bd2 Be7 6. Bg2 O-O 7. Qc2 c6 8. O-O Nbd7 9. Bf4 b6 10. Nbd2 Ba6 11. Rfe1 c5 12. e4 cxd4 13. exd5 exd5 14. Nxd4 { Paso de la maniobra: el caballo va de f3 a d4 camino de f5. } 14... Rc8 15. Rad1 Re8 16. a3 Bxc4 17. Nxc4 Rxc4 18. Qd2 Bc5 19. Nf5 $1 { El caballo llega a f5, su «oficina» frente al enroque rival. Desde aquí presiona g7, h6, d6 y e7. Motor Arkhos: +0,6 (la mejor jugada). } 19... Rxe1+ 20. Rxe1 g6 21. Bxd5 Rxf4 22. Nh6+ { El caballo de la maniobra salta desde su oficina y da jaque. } 22... Kg7 23. Qxf4 Nxd5 24. Qxf7+ { Con el caballo instalado, el resto de las piezas entra en el ataque contra el rey. } 24... Kxh6 25. Qxd5 Qf6 26. Re2 Nf8 27. b4 Bd4 28. Kg2 a5 29. bxa5 bxa5 30. Qxa5 Qc6+ 31. Kg1 Qc1+ 32. Qe1 Qc5 33. Qd2+ Kg7 34. a4 Nd7 35. Qf4 Ne5 36. Qe4 Nc6 37. Kg2 Qd6 38. Rd2 h5 39. a5 Qf6 40. a6 Ba7 41. Rd7+ Kh6 42. Qf4+ Qxf4 43. gxf4 Bd4 44. Rxd4 Nxd4 45. a7 Ne6 46. a8=Q Nxf4+ 47. Kf3 Ne6 48. Qh8+ Kg5 49. Qe5+ Kh4 50. Qxe6 g5 51. Kg2 g4 52. Qf6# { Jaque mate. 1-0. } 1-0
+
+[Event "Funchal Open 2026"]
+[Site "Funchal POR"]
+[Date "2026.11.30"]
+[Round "7.4"]
+[White "Md Imran"]
+[Black "Demchenko,A"]
+[Result "0-1"]
+[WhiteElo "2475"]
+[BlackElo "2579"]
+[ECO "D05"]
+[TimeControl "90+30"]
+[Annotator "Arkhos Chess Magazine"]
+
+{ Ruta del caballo a f4 · Modelo 11 (clásico). Juegan con el caballo las negras. Recorrido completo del caballo: g8–f6–d5–f4. Evaluación del motor Arkhos al iniciar la maniobra: -0,1. } 1. d4 Nf6 { Este es el caballo que seguiremos: sale de g8. } 2. Nf3 e6 3. e3 d5 4. Bd3 c5 5. b3 Nc6 6. Bb2 Bd6 7. dxc5 Bxc5 8. O-O O-O 9. c4 Nb4 10. Nc3 Nxd3 11. Qxd3 dxc4 12. Qxc4 Qe7 13. Rac1 b6 14. Na4 Ba3 15. Ne5 Bxb2 16. Nxb2 Qa3 17. Qc2 Bb7 18. Nbc4 Qe7 19. Rfd1 Rac8 20. Qb2 Rfd8 21. f3 Nd5 { Paso de la maniobra: el caballo va de f6 a d5 camino de f4. } 22. e4 Nf4 { El caballo llega a f4, su «oficina» frente al enroque rival. Desde aquí presiona g2, h3, d3 y e2. Motor Arkhos: -0,0. } 23. g3 Ng6 24. Nxg6 hxg6 25. Kg2 g5 26. g4 f5 27. exf5 exf5 28. Qe5 Qxe5 29. Nxe5 Rxd1 30. Rxd1 Rc2+ 31. Kh3 f4 32. Rd8+ Kh7 33. Nf7 Ba6 34. Rd1 Kg6 35. Ne5+ Kf6 36. Re1 Re2 { Aquí terminó la partida: 0-1. } 0-1
+
+[Event "Titled Tue 17th Nov 2026"]
+[Site "Internet"]
+[Date "2026.11.17"]
+[Round "4"]
+[White "Pichot,A"]
+[Black "Xiong,Jeffery"]
+[Result "0-1"]
+[WhiteElo "2560"]
+[BlackElo "2671"]
+[ECO "C01"]
+[TimeControl "300"]
+[Annotator "Arkhos Chess Magazine"]
+
+{ Ruta del caballo a f4 · Modelo 12 (blitz). Juegan con el caballo las negras. Recorrido completo del caballo: g8–e7–g6–f4. Evaluación del motor Arkhos al iniciar la maniobra: +0,3. } 1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Bd6 5. Bd3 Bg4 6. h3 Bh5 7. O-O Nc6 8. c3 Nge7 { Este es el caballo que seguiremos: sale de g8. } 9. Re1 Qd7 10. b4 f6 11. a4 O-O 12. Nbd2 Ng6 { Paso de la maniobra: el caballo va de e7 a g6 camino de f4. } 13. Qc2 Nce7 14. Ba3 Kh8 15. b5 Bxa3 16. Rxa3 Nf4 $1 { El caballo llega a f4, su «oficina» frente al enroque rival. Desde aquí presiona g2, h3, d3 y e2. Motor Arkhos: -0,2 (la mejor jugada). } 17. Bf1 Rae8 18. c4 dxc4 19. Rae3 c3 20. Rxc3 Ned5 21. Rxe8 Rxe8 22. Rc5 Bg6 23. Qb3 Bf7 24. Qc2 Ne2+ 25. Kh1 b6 26. Rc6 Re7 27. Qb2 Ndf4 28. Qa3 Bd5 29. Rc2 h6 30. Nc4 Bxf3 31. gxf3 Nxd4 32. Rd2 Re1 33. Ne3 Qxh3+ { Aquí terminó la partida: 0-1. } 0-1
+
+[Event "Total Chess Pilot KO 6"]
+[Site "Budapest HUN"]
+[Date "2026.11.19"]
+[Round "2.52"]
+[White "Vaishali,Rameshbabu"]
+[Black "Abdusattorov,Nodirbek"]
+[Result "0-1"]
+[WhiteElo "2452"]
+[BlackElo "2772"]
+[ECO "C15"]
+[TimeControl "180+2"]
+[Annotator "Arkhos Chess Magazine"]
+
+{ Ruta del caballo a f4 · Modelo 13 (blitz). Juegan con el caballo las negras. Recorrido completo del caballo: g8–e7–g6–f4. Evaluación del motor Arkhos al iniciar la maniobra: -0,9. } 1. e4 e6 2. d4 d5 3. Nc3 Bb4 4. exd5 exd5 5. Bd3 Nc6 6. Ne2 Nge7 { Este es el caballo que seguiremos: sale de g8. } 7. a3 Bxc3+ 8. bxc3 Bf5 9. O-O Qd7 10. a4 O-O-O 11. Ba3 Bxd3 12. cxd3 Rde8 13. a5 h5 14. Bc5 Ng6 { Paso de la maniobra: el caballo va de e7 a g6 camino de f4. } 15. Kh1 h4 16. h3 Qf5 17. Ng1 Nf4 $1 { El caballo llega a f4, su «oficina» frente al enroque rival. Desde aquí presiona g2, h3, d3 y e2. Motor Arkhos: -1,2 (la mejor jugada). } 18. Qa4 Qg5 { Aquí terminó la partida: 0-1. } 0-1
+
+[Event "Speed Chess en línea 2026"]
+[Site "Internet"]
+[Date "2026.11.27"]
+[Round "1.9"]
+[White "Firouzja,Alireza"]
+[Black "Artemiev,V"]
+[Result "0-1"]
+[WhiteElo "2757"]
+[BlackElo "2653"]
+[ECO "C50"]
+[TimeControl "180+1"]
+[Annotator "Arkhos Chess Magazine"]
+
+{ Ruta del caballo a f4 · Modelo 14 (blitz). Juegan con el caballo las negras. Recorrido completo del caballo: g8–f6–h5–f4. Evaluación del motor Arkhos al iniciar la maniobra: +0,3. } 1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. d3 h6 5. c3 Nf6 { Este es el caballo que seguiremos: sale de g8. } 6. b4 Bb6 7. a4 a6 8. O-O d6 9. Re1 O-O 10. Nbd2 Re8 11. Qc2 Ba7 12. h3 Nh5 { Paso de la maniobra: el caballo va de f6 a h5 camino de f4. } 13. Nf1 Qf6 14. N1h2 Nf4 $1 { El caballo llega a f4, su «oficina» frente al enroque rival. Desde aquí presiona g2, h3, d3 y e2. Motor Arkhos: +0,4. } 15. Bxf4 Qxf4 16. b5 Ne7 17. d4 Ng6 18. g3 Qf6 19. Bf1 axb5 20. axb5 Bd7 21. Kg2 Qe6 22. Ng4 Bb6 23. Ra4 Rxa4 24. Qxa4 h5 25. Ne3 Qxh3+ 26. Kg1 Qe6 27. Nd5 h4 28. Ng5 Qg4 29. Bh3 Qxg5 30. Bxd7 Rd8 31. Bf5 hxg3 32. Re3 Nf4 33. Nxf4 exf4 34. Rd3 Re8 35. Qd1 g6 36. Bh3 gxf2+ 37. Kxf2 Rxe4 38. Bg2 Qh4+ 39. Kf1 Re3 40. Rxe3 fxe3 41. Qf3 Qg5 42. Ke2 Qxb5+ 43. Kxe3 c5 44. Qxb7 cxd4+ 45. cxd4 Qg5+ 46. Kd3 Qb5+ 47. Ke3 Qb3+ 48. Kf4 Qb2 49. Bd5 Qxd4+ 50. Kg3 Qf2+ 51. Kh3 Bd4 { Aquí terminó la partida: 0-1. } 0-1
+
+[Event "Titled Tue 17th Nov 2026"]
+[Site "Internet"]
+[Date "2026.11.17"]
+[Round "9"]
+[White "Xiong,Jeffery"]
+[Black "Tsydypov,Z"]
+[Result "1-0"]
+[WhiteElo "2671"]
+[BlackElo "2509"]
+[ECO "B10"]
+[TimeControl "300"]
+[Annotator "Arkhos Chess Magazine"]
+
+{ Ruta del caballo a f5 · Modelo 15 (blitz). Juegan con el caballo las blancas. Recorrido completo del caballo: g1–f3–h4–f5. Evaluación del motor Arkhos al iniciar la maniobra: +1,5. } 1. e4 c6 2. Nf3 { Este es el caballo que seguiremos: sale de g1. } 2... d5 3. d3 Qc7 4. Nbd2 g6 5. g3 Bg7 6. Bg2 e5 7. O-O Ne7 8. Re1 O-O 9. c3 h6 10. a4 Be6 11. a5 Nd7 12. Nb3 dxe4 13. dxe4 f5 14. exf5 gxf5 15. Nbd4 Bd5 16. a6 bxa6 17. Nh4 { Paso de la maniobra: el caballo va de f3 a h4 camino de f5. } 17... Nc5 18. Bxd5+ cxd5 19. Ndxf5 Nxf5 20. Nxf5 $1 { El caballo llega a f5, su «oficina» frente al enroque rival. Desde aquí presiona g7, h6, d6 y e7. Motor Arkhos: +3,9 (la mejor jugada). } 20... Qf7 21. Qxd5 Qxd5 22. Ne7+ { El caballo de la maniobra salta desde su oficina y da jaque. } 22... Kh7 23. Nxd5 { El caballo de la maniobra salta desde su oficina con captura. } 23... Nd3 24. Re2 Rad8 25. Nc7 Rd6 26. Be3 Rb8 27. b4 Rc8 28. Rxa6 Rd7 29. Ne6 Rxc3 30. Nxg7 Kxg7 31. Rxa7 Rxa7 32. Bxa7 Rb3 33. Bc5 Kf6 34. Kg2 Nxb4 35. Bf8 h5 36. Bxb4 Rxb4 37. h4 e4 38. Ra2 Rb5 39. Ra8 Ke5 40. Rd8 Rb2 41. Kf1 Rb1+ 42. Ke2 Rb2+ 43. Rd2 Rb5 44. Ra2 Rc5 45. Ra3 Kd4 46. Kd2 Rb5 47. Ra2 Ke5 48. Rc2 Kd4 49. Ke2 Ra5 50. Rd2+ Ke5 51. Kf1 Ra3 52. Re2 Kf5 53. Kg2 Rb3 54. Re1 Rb2 55. Re3 Ra2 56. Rb3 Ra5 57. Rb8 Ke5 58. Rg8 Ra2 59. Rf8 Kd4 60. Kh3 Ra5 61. Rf4 Rb5 62. f3 Re5 63. Rxe4+ Rxe4 64. fxe4 Kxe4 65. g4 Kf4 66. g5 Ke5 67. Kg3 Kf5 68. Kf3 Ke5 69. Ke3 Kf5 70. Kd4 Kg6 71. Ke5 Kf7 72. Kd6 Kg7 73. Ke7 Kg6 74. Kf8 Kf5 75. Kf7 Kg4 76. g6 Kxh4 77. g7 Kh3 78. g8=Q h4 79. Qg5 { Aquí terminó la partida: 1-0. } 1-0
