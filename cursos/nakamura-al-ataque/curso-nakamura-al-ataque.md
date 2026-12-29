@@ -54,3 +54,23 @@ Curso de Arkhos Chess. Las 15 partidas del capítulo 1 más 25 partidas nuevas d
 | 38 | Sargsyan, Shant – Nakamura, Hikaru | 0-1 | Titled Tue 1st Apr Late | 2025 | Partida en línea con negras. Nakamura lanza el alfil a f2 (23...Axf2+) y luego a h3 (27...Axh3+): el rey blanco queda solo frente a la dama y el alfil negros. |
 | 39 | Nakamura, Hikaru – Kollars, Dmitrij | 1-0 | 1st 3-0 Thu 5th Mar 2026 | 2026 | Partida relámpago en línea. Nakamura entrega la calidad en a1; el caballo llega a f6 con jaque y la torre entra por a8 y h8 hasta dar mate en h6. |
 | 40 | Nakamura, Hikaru – Yakubboev, Nodirbek | 1-0 | Titled Tue 25th Aug 2026 | 2026 | Partida en línea. Las negras entregan la calidad en e4, pero Nakamura contraataca: 25.Te8+ y 26.Da8 llevan dama y torre a la octava fila, y luego los peones «e» y «f» rompen hasta f7. |
+
+Cada partida del capítulo 1 trae además 2 preguntas de repaso de cálculo (defensa alternativa del rival y jugada tentadora que no basta), con la respuesta verificada por el motor Arkhos al final de la partida.
+
+# Capítulo 2 — Golpes tácticos sobre el rey (40 diagramas)
+
+Archivos: `Nakamura-cap2-40-diagramas-Arkhos.pgn` (cada diagrama como posición inicial, con la solución) y `Nakamura-cap2-40-diagramas.pdf` (diagramas con preguntas y, al final, las soluciones).
+
+- Nakamura juega y gana; el diagrama se ve desde su lado.
+- La jugada clave es la única que gana según el motor Arkhos (la segunda mejor no pasa de +1,5).
+- Los mates se comprobaron hasta el final contra la mejor defensa.
+- Ninguna posición sale de las 40 partidas del capítulo 1.
+- Preguntas de repaso en cada diagrama: la otra defensa del rival, la jugada tentadora que no basta y el conteo exacto del mate o de la ganancia.
+
+# Capítulo 3 — El rey de Nakamura como pieza de ataque en los finales (20 modelos)
+
+Archivos: `Nakamura-cap3-rey-atacante-finales-Arkhos.pgn` y `Nakamura-cap3-rey-atacante.pdf`.
+
+- En cada modelo, la jugada que decide es de rey y el motor Arkhos confirma que es claramente la mejor.
+- Se descartaron las capturas obligadas (recapturas) y las posiciones demasiado simples.
+- 3 o 4 preguntas de repaso por modelo: la jugada de rey correcta, por qué la alternativa natural es peor, la otra defensa del rival y el camino que siguió el rey en la partida.

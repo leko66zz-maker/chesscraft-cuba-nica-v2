@@ -1,0 +1,519 @@
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 1"]
+[Site "Los Inmortales IV"]
+[Date "2002.12.04"]
+[Round "?"]
+[White "Oratovsky, M"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "2r5/2k2pBp/1pP1p3/pB1r4/P3nP2/4b3/2R3PP/5R1K b - - 0 35"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 1. Juegan las negras y ganan. Oratovsky, M – Nakamura, Hikaru, Los Inmortales IV 2002. Preguntas de repaso: (1) Txb5 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (2) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 35... Ng3+ $3 36. hxg3 Rh5# { Mate en 2 contra la mejor defensa. Respuestas: (1) 35…Txb5 36.axb5 Td8 37.g4 Ad4 38.Ae5+ Rc8 39.g5 — motor Arkhos +3,5; la diferencia con Cg3+ es enorme. (2) Mate en 2: 35…Cg3+ 36.hxg3 Th5#. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 2"]
+[Site "125th NY Masters"]
+[Date "2004.11.16"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Stripunsky, A"]
+[Result "1-0"]
+[FEN "br2r1k1/3qb2p/4p1p1/4p2n/p5Q1/3BN3/PP2N1PP/2R2R1K w - - 0 28"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 2. Juegan las blancas y ganan. Nakamura, Hikaru – Stripunsky, A, 125th NY Masters 2004. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) Dxe6+ también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿Qué gana exactamente el bando que ataca al final de la línea principal? } 28. Bxg6 $3 Nf6 29. Rxf6 Bxf6 30. Bxe8+ Qg7 31. Qxe6+ { Al final de la línea las blancas quedan con ventaja decisiva (motor Arkhos +6,2): el balance de material mejora en 5 puntos (1 caballo, 2 peones de diferencia a su favor). Respuestas: (1) Tras 28.Axg6, la otra defensa es Axg2+: 28…Axg2+ 29.Cxg2 Cf6 30.Txf6 Axf6 31.Axe8+ Dg7 32.Dxe6+ Rh8 — motor Arkhos +6,8. (2) 28.Dxe6+ Dxe6 29.Ac4 Dxc4 30.Cxc4 Af8 31.Tce1 Rh8 — motor Arkhos -5,7; la diferencia con Axg6 es enorme. (3) Al final de la línea las blancas quedan con ventaja decisiva (motor Arkhos +6,2): el balance de material mejora en 5 puntos (1 caballo, 2 peones de diferencia a su favor). } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 3"]
+[Site "45th Biel GM"]
+[Date "2012.08.01"]
+[Round "?"]
+[White "Bacrot, E"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "r4rk1/p1R2ppp/3Pq3/1pB2b2/5P2/1P1Q2P1/P2K4/4R3 b - - 2 30"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 3. Juegan las negras y ganan. Bacrot, E – Nakamura, Hikaru, 45th Biel GM 2012. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) Axd3 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿Qué gana exactamente el bando que ataca al final de la línea principal? } 30... Qxe1+ $3 31. Kxe1 Bxd3 32. d7 Rfd8 33. g4 f5 { Al final de la línea las negras quedan con ventaja decisiva (motor Arkhos -4,9): el balance de material mejora en 5 puntos (1 torre de diferencia a su favor). Respuestas: (1) Tras 30…Dxe1+, la otra defensa es Rc2: 31.Rc2 De2+ 32.Rc1 Dxd3 33.Ad4 Tfe8 34.Ae5 De3+ 35.Rd1 — mate en 17. (2) 30…Axd3 31.Txe6 fxe6 32.Rxd3 Tf7 33.Tc6 Tf5 34.Rc3 — motor Arkhos +0,3; la diferencia con Dxe1+ es enorme. (3) Al final de la línea las negras quedan con ventaja decisiva (motor Arkhos -4,9): el balance de material mejora en 5 puntos (1 torre de diferencia a su favor). } 0-1
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 4"]
+[Site "1st FIDE GP London 2012"]
+[Date "2012.09.22"]
+[Round "?"]
+[White "Kasimdzhanov, R"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "8/3R4/1Br3k1/P3p1n1/4n3/3BR3/7r/3K4 b - - 2 60"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 4. Juegan las negras y ganan. Kasimdzhanov, R – Nakamura, Hikaru, 1st FIDE GP London 2012 2012. Preguntas de repaso: (1) Th1+ también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (2) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 60... Rd2+ $3 61. Ke1 Rc1# { Mate en 2 contra la mejor defensa. Respuestas: (1) 60…Th1+ 61.Te1 Th4 62.Ad8 Rh5 63.Axg5 Cxg5 64.Txe5 — motor Arkhos +1,8; la diferencia con Td2+ es enorme. (2) Mate en 2: 60…Td2+ 61.Re1 Tc1#. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 5"]
+[Site "8th Tal Memorial"]
+[Date "2013.06.14"]
+[Round "?"]
+[White "Kramnik, V"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "1r4k1/7p/2p1P1n1/2b5/8/1qB2RPP/1R5K/5B2 b - - 4 48"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 5. Juegan las negras y ganan. Kramnik, V – Nakamura, Hikaru, 8th Tal Memorial 2013. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) Ag1+ también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿Qué gana exactamente el bando que ataca al final de la línea principal? } 48... Qxb2+ $3 49. Bxb2 Rxb2+ 50. Bg2 Ne7 51. h4 Re2 { Al final de la línea las negras quedan con ventaja decisiva (motor Arkhos -3,9). Respuestas: (1) Tras 48…Dxb2+, la otra defensa es Ag2: 49.Ag2 Dc2 50.e7 Cxe7 51.Tf1 Dxc3 52.h4 Tb2 53.Rh3 — motor Arkhos -38,4. (2) 48…Ag1+ 49.Rxg1 Dxb2 50.Axb2 Txb2 51.h4 Tb1 52.h5 — motor Arkhos +2,2; la diferencia con Dxb2+ es enorme. (3) Al final de la línea las negras quedan con ventaja decisiva (motor Arkhos -3,9). } 0-1
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 6"]
+[Site "Gibraltar Masters 2016"]
+[Date "2016.01.30"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Muzychuk, M"]
+[Result "1-0"]
+[FEN "r4rk1/2qn1p2/b2b1npp/p1P5/1pBP2P1/4PN1P/PPQB4/2KR2R1 w - - 0 23"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 6. Juegan las blancas y ganan. Nakamura, Hikaru – Muzychuk, M, Gibraltar Masters 2016 2016. Preguntas de repaso: (1) Axa6 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (2) ¿Qué gana exactamente el bando que ataca al final de la línea principal? } 23. Qxg6+ $3 Kh8 24. Qxh6+ Nh7 25. Ng5 Nf6 26. Rgf1 { Al final de la línea las blancas quedan con ventaja decisiva (motor Arkhos +7,4): el balance de material mejora en 2 puntos (2 peones de diferencia a su favor). Respuestas: (1) 23.Axa6 Txa6 24.g5 hxg5 25.Rb1 Axc5 26.dxc5 Cxc5 — motor Arkhos -1,0; la diferencia con Dxg6+ es enorme. (2) Al final de la línea las blancas quedan con ventaja decisiva (motor Arkhos +7,4): el balance de material mejora en 2 puntos (2 peones de diferencia a su favor). } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 7"]
+[Site "Gibraltar Masters TB"]
+[Date "2017.02.02"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Anton Guijarro, D"]
+[Result "1-0"]
+[FEN "6rk/r1p4n/3p1p2/N2Pp3/1P2Pq2/7R/4Q2P/6RK w - - 9 42"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 7. Juegan las blancas y ganan. Nakamura, Hikaru – Anton Guijarro, D, Gibraltar Masters TB 2017. Preguntas de repaso: (1) Txg8+ también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (2) ¿Qué gana exactamente el bando que ataca al final de la línea principal? } 42. Rxh7+ $3 Kxh7 43. Qh5+ Qh6 44. Qxh6+ Kxh6 45. Rxg8 { Al final de la línea las blancas quedan con ventaja decisiva (motor Arkhos +5,4): el balance de material mejora en 3 puntos (1 caballo de diferencia a su favor). Respuestas: (1) 42.Txg8+ Rxg8 43.Tg3+ Rh8 44.Tg4 Dh6 45.Df3 Ta8 — motor Arkhos +0,0; la diferencia con Txh7+ es enorme. (2) Al final de la línea las blancas quedan con ventaja decisiva (motor Arkhos +5,4): el balance de material mejora en 3 puntos (1 caballo de diferencia a su favor). } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 8"]
+[Site "Speed 1m+1spm 2017"]
+[Date "2018.01.03"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Carlsen, M"]
+[Result "1-0"]
+[FEN "r1bq2k1/1pp2ppp/5n2/4r3/2p5/pP1BP3/P2QNPPP/R4RK1 w - - 0 16"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 8. Juegan las blancas y ganan. Nakamura, Hikaru – Carlsen, M, Speed 1m+1spm 2017 2018. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) bxc4 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿Qué gana exactamente el bando que ataca al final de la línea principal? } 16. Bxh7+ $3 Kxh7 17. Qxd8 cxb3 18. Qxc7 Re8 19. axb3 { Al final de la línea las blancas quedan con ventaja decisiva (motor Arkhos +5,6): el balance de material mejora en 8 puntos (1 dama, 2 peones de diferencia a su favor). Respuestas: (1) Tras 16.Axh7+, la otra defensa es Cxh7: 16…Cxh7 17.Dxd8+ Cf8 18.Dxc7 Te8 19.Dxc4 b6 20.Cd4 Ta5 — motor Arkhos +5,9. (2) 16.bxc4 Af5 17.Cf4 Axd3 18.Cxd3 Te7 19.Tfd1 Td7 — motor Arkhos -0,2; la diferencia con Axh7+ es enorme. (3) Al final de la línea las blancas quedan con ventaja decisiva (motor Arkhos +5,6): el balance de material mejora en 8 puntos (1 dama, 2 peones de diferencia a su favor). } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 9"]
+[Site "PRO League Group Stage"]
+[Date "2018.02.24"]
+[Round "?"]
+[White "Andriasian, Z"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "8/p2Q2bk/8/5N1p/4p3/1PP2nB1/P5KP/2q5 b - - 3 51"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 9. Juegan las negras y ganan. Andriasian, Z – Nakamura, Hikaru, PRO League Group Stage 2018. Preguntas de repaso: (1) Dxc3 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (2) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 51... Qg1+ $3 52. Kh3 Qf1# { Mate en 2 contra la mejor defensa. Respuestas: (1) 51…Dxc3 52.Cxg7 Dxg7 53.Dxg7+ Rxg7 54.b4 h4 55.Af2 — motor Arkhos +1,3; la diferencia con Dg1+ es enorme. (2) Mate en 2: 51…Dg1+ 52.Rh3 Df1#. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 10"]
+[Site "6th Norway Blitz 2018"]
+[Date "2018.05.27"]
+[Round "?"]
+[White "Aronian, L"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "8/pp4pk/7p/P2P4/1BQP1q2/2Pn3P/6P1/6K1 b - - 6 41"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 10. Juegan las negras y ganan. Aronian, L – Nakamura, Hikaru, 6th Norway Blitz 2018 2018. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) De3+ también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 41... Qf2+ $3 42. Kh2 Ne1 43. Qe2 Qxe2 44. Kg3 g5 45. Kh2 Qxg2# { Mate en 5 contra la mejor defensa. Respuestas: (1) Tras 41…Df2+, la otra defensa es Rh1: 42.Rh1 Cf4 43.Dd3+ Cxd3 44.g3 Ce1 45.c4 Dg2# — mate en 4. (2) 41…De3+ 42.Rh1 Dc1+ 43.Rh2 Df4+ 44.Rh1 — motor Arkhos +0,0; la diferencia con Df2+ es enorme. (3) Mate en 5: 41…Df2+ 42.Rh2 Ce1 43.De2 Dxe2 44.Rg3 g5 45.Rh2 Dxg2#. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 11"]
+[Site "Speed 2020"]
+[Date "2020.12.13"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Vachier Lagrave, M"]
+[Result "1-0"]
+[FEN "4b1k1/2Q5/pK2p1p1/6N1/7P/q4P2/8/8 w - - 14 90"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 11. Juegan las blancas y ganan. Nakamura, Hikaru – Vachier Lagrave, M, Speed 2020 2020. Preguntas de repaso: (1) Cxe6 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (2) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 90. Qh7+ $3 Kf8 91. Nxe6# { Mate en 2 contra la mejor defensa. Respuestas: (1) 90.Cxe6 Db3+ 91.Ra7 Dxe6 92.Dc5 Dd7+ 93.Rxa6 Dc6+ — motor Arkhos -4,8; la diferencia con Dh7+ es enorme. (2) Mate en 2: 90.Dh7+ Rf8 91.Cxe6#. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 12"]
+[Site "Speed 2020"]
+[Date "2020.12.13"]
+[Round "?"]
+[White "Vachier Lagrave, M"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "8/5k1p/8/3pQ2n/P3b3/6PP/1P4r1/5K2 b - - 4 29"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 12. Juegan las negras y ganan. Vachier Lagrave, M – Nakamura, Hikaru, Speed 2020 2020. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) Txg3 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿Qué gana exactamente el bando que ataca al final de la línea principal? } 29... Nxg3+ $3 30. Ke1 Re2+ 31. Kd1 Bc2+ 32. Kc1 Rxe5 { Al final de la línea las negras quedan con ventaja decisiva (motor Arkhos -34,3): el balance de material mejora en 10 puntos (1 dama, 1 peón de diferencia a su favor). Respuestas: (1) Tras 29…Cxg3+, la otra defensa es Dxg3: 30.Dxg3 Txg3 31.Re2 Txh3 32.a5 Th2+ 33.Re3 Txb2 34.Rf4 — motor Arkhos -35,8. (2) 29…Txg3 30.Dxh5+ Tg6 31.Dxh7+ Re6 32.Dh8 Rf5 33.Re2 — motor Arkhos +4,6; la diferencia con Cxg3+ es enorme. (3) Al final de la línea las negras quedan con ventaja decisiva (motor Arkhos -34,3): el balance de material mejora en 10 puntos (1 dama, 1 peón de diferencia a su favor). } 0-1
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 13"]
+[Site "Bullet Open KO"]
+[Date "2020.12.20"]
+[Round "?"]
+[White "Firouzja, Alireza"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "5Q2/pp6/kq6/3QP3/3P4/PP1P4/1rr4P/5R1K b - - 0 34"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 13. Juegan las negras y ganan. Firouzja, Alireza – Nakamura, Hikaru, Bullet Open KO 2020. Preguntas de repaso: (1) Dxb3 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (2) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 34... Rxh2+ $3 35. Kg1 Qg6+ 36. Qg2 Qxg2# { Mate en 3 contra la mejor defensa. Respuestas: (1) 34…Dxb3 35.Tf6+ b6 36.Dxb3 Txb3 37.Tf2 Tc1+ 38.Rg2 — motor Arkhos +6,4; la diferencia con Txh2+ es enorme. (2) Mate en 3: 34…Txh2+ 35.Rg1 Dg6+ 36.Dg2 Dxg2#. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 14"]
+[Site "NIC Classic KO 2021"]
+[Date "2021.05.02"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Carlsen, M"]
+[Result "1-0"]
+[FEN "3r4/1p1PN1pk/4Q3/1P3p2/4b2p/4q2P/3R2P1/5K2 w - - 0 44"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 14. Juegan las blancas y ganan. Nakamura, Hikaru – Carlsen, M, NIC Classic KO 2021 2021. Preguntas de repaso: (1) Dxe4 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (2) ¿Qué gana exactamente el bando que ataca al final de la línea principal? } 44. Qg6+ $3 Kh8 45. Qh5+ Qh6 46. Qe8+ Kh7 47. Qxd8 { Al final de la línea las blancas quedan con ventaja decisiva (motor Arkhos +32,9): el balance de material mejora en 5 puntos (1 torre de diferencia a su favor). Respuestas: (1) 44.Dxe4 fxe4 45.Td5 Tf8+ 46.Tf5 Txf5+ 47.Cxf5 Dd3+ — motor Arkhos -6,2; la diferencia con Dg6+ es enorme. (2) Al final de la línea las blancas quedan con ventaja decisiva (motor Arkhos +32,9): el balance de material mejora en 5 puntos (1 torre de diferencia a su favor). } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 15"]
+[Site "Speed 2021"]
+[Date "2021.12.06"]
+[Round "?"]
+[White "Giri, A"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "2k2r2/p7/q1B1p3/3pP3/1p1P4/4Q1P1/5P2/5R1K b - - 0 36"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 15. Juegan las negras y ganan. Giri, A – Nakamura, Hikaru, Speed 2021 2021. Preguntas de repaso: (1) Th8+ también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (2) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 36... Qxf1+ $1 37. Kh2 Rh8+ 38. Qh6 Rxh6# { Mate en 3 contra la mejor defensa. Respuestas: (1) 36…Th8+ 37.Rg2 Rb8 38.Tc1 Db6 39.Aa4 Da5 40.Ad7 — motor Arkhos +5,0; la diferencia con Dxf1+ es enorme. (2) Mate en 3: 36…Dxf1+ 37.Rh2 Th8+ 38.Dh6 Txh6#. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 16"]
+[Site "Rapid Wk4 Swiss"]
+[Date "2022.03.05"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Maghsoodloo, Parham"]
+[Result "1-0"]
+[FEN "6R1/8/1p5r/p5R1/P5P1/1P2P3/5Kpk/8 w - - 1 41"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 16. Juegan las blancas y ganan. Nakamura, Hikaru – Maghsoodloo, Parham, Rapid Wk4 Swiss 2022. Preguntas de repaso: (1) Txa5 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (2) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 41. Rh5+ $3 Rxh5 42. gxh5 b5 43. h6 g1=Q+ 44. Rxg1 bxa4 45. h7 axb3 46. h8=Q# { Mate en 6 contra la mejor defensa. Respuestas: (1) 41.Txa5 g1=D+ 42.Rf3 bxa5 43.Tf8 Dd1+ 44.Rf2 Th3 — motor Arkhos -6,9; la diferencia con Th5+ es enorme. (2) Mate en 6: 41.Th5+ Txh5 42.gxh5 b5 43.h6 g1=D+ 44.Txg1 bxa4 45.h7 axb3 46.h8=D#. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 17"]
+[Site "Rapid Wk9 KO"]
+[Date "2022.04.10"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Fedoseev, Vl3"]
+[Result "1-0"]
+[FEN "8/6Rp/1p3p2/4p3/6Pk/p3B3/1q6/3R2K1 w - - 1 51"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 17. Juegan las blancas y ganan. Nakamura, Hikaru – Fedoseev, Vl3, Rapid Wk9 KO 2022. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) Txh7+ también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 51. Bf2+ $3 Qxf2+ 52. Kxf2 a2 53. Rh1# { Mate en 3 contra la mejor defensa. Respuestas: (1) Tras 51.Af2+, la otra defensa es Rh3: 51…Rh3 52.Td3# — mate en 1. (2) 51.Txh7+ Rg3 52.Rf1 a2 53.Re1 Dc3+ 54.Ad2 Dc2 — motor Arkhos -6,9; la diferencia con Af2+ es enorme. (3) Mate en 3: 51.Af2+ Dxf2+ 52.Rxf2 a2 53.Th1#. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 18"]
+[Site "Titled Tue 12th Apr Early"]
+[Date "2022.04.12"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Jobava, Ba"]
+[Result "1-0"]
+[FEN "8/R3Rpkp/4p3/1Q1p1p2/P2b1P2/5qPK/5r1P/8 w - - 0 40"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 18. Juegan las blancas y ganan. Nakamura, Hikaru – Jobava, Ba, Titled Tue 12th Apr Early 2022. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) Dxd5 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 40. Rxf7+ $3 Kg6 41. Rg7+ Bxg7 42. Qe8+ Kh6 43. Qxe6+ Kh5 44. Qxf5+ Kh6 45. Qg5# { Mate en 6 contra la mejor defensa. Respuestas: (1) Tras 40.Txf7+, la otra defensa es Rh6: 40…Rh6 41.Txh7+ Rg6 42.De8+ Rf6 43.Df7# — mate en 3. (2) 40.Dxd5 Dh5# — queda perdido; la diferencia con Txf7+ es enorme. (3) Mate en 6: 40.Txf7+ Rg6 41.Tg7+ Axg7 42.De8+ Rh6 43.Dxe6+ Rh5 44.Dxf5+ Rh6 45.Dg5#. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 19"]
+[Site "Titled Tue 26th Apr Late"]
+[Date "2022.04.26"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Muradli, Mahammad"]
+[Result "1-0"]
+[FEN "1R1Q1n2/p4pk1/4b1p1/7p/1P6/4PpPP/P1q2P1K/8 w - - 1 38"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 19. Juegan las blancas y ganan. Nakamura, Hikaru – Muradli, Mahammad, Titled Tue 26th Apr Late 2022. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) Dd4+ también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 38. Qxf8+ $3 Kf6 39. Qd8+ Kf5 40. Rb5+ Qc5 41. Rxc5+ Bd5 42. Qxd5+ Kf6 43. Qe5# { Mate en 6 contra la mejor defensa. Respuestas: (1) Tras 38.Dxf8+, la otra defensa es Rh7: 38…Rh7 39.Dh8# — mate en 1. (2) 38.Dd4+ Rg8 39.e4 De2 40.g4 Df1 41.Txf8+ Rxf8 — motor Arkhos -4,4; la diferencia con Dxf8+ es enorme. (3) Mate en 6: 38.Dxf8+ Rf6 39.Dd8+ Rf5 40.Tb5+ Dc5 41.Txc5+ Ad5 42.Dxd5+ Rf6 43.De5#. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 20"]
+[Site "RCC Wk12 Swiss"]
+[Date "2022.04.30"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Erigaisi, Arjun"]
+[Result "1-0"]
+[FEN "8/R4pk1/1r1q2p1/3BP2p/4Q3/4P1PP/6K1/1q6 w - - 0 35"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 20. Juegan las blancas y ganan. Nakamura, Hikaru – Erigaisi, Arjun, RCC Wk12 Swiss 2022. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) Dxg6+ también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿Qué gana exactamente el bando que ataca al final de la línea principal? } 35. Rxf7+ $3 Kh8 36. exd6 Qxe4+ 37. Bxe4 Rxd6 38. Kf3 { Al final de la línea las blancas quedan con ventaja decisiva (motor Arkhos +6,0): el balance de material mejora en 9 puntos (1 dama de diferencia a su favor). Respuestas: (1) Tras 35.Txf7+, la otra defensa es Rh6: 35…Rh6 36.exd6 Dxe4+ 37.Axe4 Txd6 38.h4 Td2+ 39.Rf3 Td1 — motor Arkhos +6,8. (2) 35.Dxg6+ Ddxg6 36.Txf7+ Rh6 37.g4 Tb2+ 38.Tf2 Txf2+ — queda perdido; la diferencia con Txf7+ es enorme. (3) Al final de la línea las blancas quedan con ventaja decisiva (motor Arkhos +6,0): el balance de material mejora en 9 puntos (1 dama de diferencia a su favor). } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 21"]
+[Site "RCC Wk13 KO"]
+[Date "2022.05.08"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Demchenko, A"]
+[Result "1-0"]
+[FEN "6k1/5r2/3qpQp1/1P1p3p/p1nP2B1/4P2P/P4PP1/6K1 w - - 0 30"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 21. Juegan las blancas y ganan. Nakamura, Hikaru – Demchenko, A, RCC Wk13 KO 2022. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) Dxg6+ también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿Qué gana exactamente el bando que ataca al final de la línea principal? } 30. Bxe6 $3 Qc7 31. Qxg6+ Kf8 32. b6 Nxb6 33. Bxf7 { Al final de la línea las blancas quedan con ventaja decisiva (motor Arkhos +5,1): el balance de material mejora en 6 puntos (1 torre, 1 peón de diferencia a su favor). Respuestas: (1) Tras 30.Axe6, la otra defensa es Dxe6: 30…Dxe6 31.Dxe6 Rg7 32.Dxd5 Cd2 33.b6 a3 34.De5+ Rh7 — motor Arkhos +6,1. (2) 30.Dxg6+ Rf8 31.Axe6 Tc7 32.h4 Re7 33.Df7+ Rd8 — motor Arkhos +0,9; la diferencia con Axe6 es enorme. (3) Al final de la línea las blancas quedan con ventaja decisiva (motor Arkhos +5,1): el balance de material mejora en 6 puntos (1 torre, 1 peón de diferencia a su favor). } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 22"]
+[Site "Titled Tue 2nd Aug Early"]
+[Date "2022.08.02"]
+[Round "?"]
+[White "Harsha, B"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "5n1k/5Q1p/3R4/5p2/2B1p2P/4P1P1/5PK1/qr6 b - - 4 46"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 22. Juegan las negras y ganan. Harsha, B – Nakamura, Hikaru, Titled Tue 2nd Aug Early 2022. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) Dg7 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 46... Rg1+ $3 47. Kh2 Rh1+ 48. Kg2 Qg1# { Mate en 3 contra la mejor defensa. Respuestas: (1) Tras 46…Tg1+, la otra defensa es Rh3: 47.Rh3 Th1+ 48.Rg2 Dg1# — mate en 2. (2) 46…Dg7 47.Dxf5 Tb8 48.h5 h6 49.Dxe4 Tc8 50.Aa6 — motor Arkhos +6,2; la diferencia con Tg1+ es enorme. (3) Mate en 3: 46…Tg1+ 47.Rh2 Th1+ 48.Rg2 Dg1#. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 23"]
+[Site "Titled Tue 16th Aug Late"]
+[Date "2022.08.16"]
+[Round "?"]
+[White "Shimanov, A"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "6k1/8/P1p2p2/4pNp1/3p1nP1/5PK1/3bq2R/Q7 b - - 4 44"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 23. Juegan las negras y ganan. Shimanov, A – Nakamura, Hikaru, Titled Tue 16th Aug Late 2022. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) De1+ también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 44... Be1+ $3 45. Qxe1 Qxe1+ 46. Rf2 Qg1+ 47. Rg2 Qxg2# { Mate en 4 contra la mejor defensa. Respuestas: (1) Tras 44…Ae1+, la otra defensa es Tf2: 45.Tf2 Dxf2# — mate en 1. (2) 44…De1+ 45.Dxe1 Axe1+ 46.Tf2 Ce6 47.a7 Cc7 48.Cd6 — motor Arkhos +0,0; la diferencia con Ae1+ es enorme. (3) Mate en 4: 44…Ae1+ 45.Dxe1 Dxe1+ 46.Tf2 Dg1+ 47.Tg2 Dxg2#. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 24"]
+[Site "CGC KO 2022"]
+[Date "2022.11.03"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Duda, J"]
+[Result "1-0"]
+[FEN "1r2k3/5q2/Q1p1r2p/3p1p2/3b2p1/8/PP3PP1/2R1R1K1 w - - 0 33"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 24. Juegan las blancas y ganan. Nakamura, Hikaru – Duda, J, CGC KO 2022 2022. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) Txe6+ también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿Qué gana exactamente el bando que ataca al final de la línea principal? } 33. Qxc6+ $3 Ke7 34. Qc7+ Kf6 35. Qxb8 Kg6 36. g3 { Al final de la línea las blancas quedan con ventaja decisiva (motor Arkhos +4,5): el balance de material mejora en 6 puntos (1 torre, 1 peón de diferencia a su favor). Respuestas: (1) Tras 33.Dxc6+, la otra defensa es Rf8: 33…Rf8 34.Txe6 Td8 35.Td6 Te8 36.Txd5 Axb2 37.Tcd1 De6 — motor Arkhos +5,2. (2) 33.Txe6+ Dxe6 34.Da4 Axb2 35.Td1 Ae5 36.Da7 Rf8 — motor Arkhos -4,7; la diferencia con Dxc6+ es enorme. (3) Al final de la línea las blancas quedan con ventaja decisiva (motor Arkhos +4,5): el balance de material mejora en 6 puntos (1 torre, 1 peón de diferencia a su favor). } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 25"]
+[Site "Tata Steel India Blitz"]
+[Date "2022.12.04"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Abdusattorov, Nodirbek"]
+[Result "1-0"]
+[FEN "2bQ4/5pk1/r2R3p/2p1pp2/2P1P3/4qPP1/6KP/5B2 w - - 0 47"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 25. Juegan las blancas y ganan. Nakamura, Hikaru – Abdusattorov, Nodirbek, Tata Steel India Blitz 2022. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) Txa6 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 47. Qf6+ $3 Kh7 48. Qxf7+ Kh8 49. Rd8# { Mate en 3 contra la mejor defensa. Respuestas: (1) Tras 47.Df6+, la otra defensa es Rg8: 47…Rg8 48.Td8+ Rh7 49.Dxf7# — mate en 2. (2) 47.Txa6 Axa6 48.exf5 Ab7 49.f6+ Rg6 50.Dd3+ Dxd3 — motor Arkhos -0,0; la diferencia con Df6+ es enorme. (3) Mate en 3: 47.Df6+ Rh7 48.Dxf7+ Rh8 49.Td8#. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 26"]
+[Site "CCT Final Playoff 2023"]
+[Date "2023.12.10"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Firouzja, Alireza"]
+[Result "1-0"]
+[FEN "2q1r1k1/pRQ3p1/3R1n1p/4pP2/2p3r1/6N1/5PP1/6K1 w - - 6 46"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 26. Juegan las blancas y ganan. Nakamura, Hikaru – Firouzja, Alireza, CCT Final Playoff 2023 2023. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) Txa7 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 46. Qf7+ $3 Kh8 47. Rxf6 Qxb7 48. Qxe8+ Kh7 49. Rf8 Qb1+ 50. Nf1 Rxg2+ 51. Kxg2 Qe4+ 52. Kg1 Qg4+ 53. Ng3 Qd1+ 54. Kh2 Qg1+ 55. Kxg1 c3 56. Rh8# { Mate en 11 contra la mejor defensa. Respuestas: (1) Tras 46.Df7+, la otra defensa es Rh7: 46…Rh7 47.Txf6 Te6 48.Txe6 Tg5 49.Ce4 Dd8 50.Cxg5+ Dxg5 — mate en 7. (2) 46.Txa7 Dxc7 47.Txc7 Ta8 48.Td1 Tf4 49.f3 h5 — motor Arkhos -0,1; la diferencia con Df7+ es enorme. (3) Mate en 11: 46.Df7+ Rh8 47.Txf6 Dxb7 48.Dxe8+ Rh7 49.Tf8 Db1+ 50.Cf1 Txg2+ 51.Rxg2 De4+ 52.Rg1 Dg4+ 53.Cg3 Dd1+ 54.Rh2 Dg1+ 55.Rxg1 c3 56.Th8#. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 27"]
+[Site "Titled Tue 9th Jan Late"]
+[Date "2024.01.09"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Anton Guijarro, D"]
+[Result "1-0"]
+[FEN "3QR3/1b3rpk/7p/8/p1pN1P1P/P1P3P1/1P5K/1q6 w - - 5 38"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 27. Juegan las blancas y ganan. Nakamura, Hikaru – Anton Guijarro, D, Titled Tue 9th Jan Late 2024. Preguntas de repaso: (1) Rh3 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (2) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 38. Rh8+ $3 Kg6 39. h5+ Kxh5 40. Qg5# { Mate en 3 contra la mejor defensa. Respuestas: (1) 38.Rh3 Dh1+ 39.Rg4 Ae4 40.Th8+ Rg6 41.De8 Dd1+ — motor Arkhos +0,0; la diferencia con Th8+ es enorme. (2) Mate en 3: 38.Th8+ Rg6 39.h5+ Rxh5 40.Dg5#. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 28"]
+[Site "Titled Tue 19th Mar Late"]
+[Date "2024.03.19"]
+[Round "?"]
+[White "Bok, B"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "3k4/8/2bP4/8/3P4/6p1/r5N1/4RRK1 b - - 0 35"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 28. Juegan las negras y ganan. Bok, B – Nakamura, Hikaru, Titled Tue 19th Mar Late 2024. Preguntas de repaso: (1) Axg2 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (2) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 35... Rxg2+ $3 36. Kh1 Rh2+ 37. Kg1 Rh1# { Mate en 3 contra la mejor defensa. Respuestas: (1) 35…Axg2 36.Tf8+ Rd7 37.Tg8 Rxd6 38.Te5 Ab7 39.Txg3 — motor Arkhos +3,3; la diferencia con Txg2+ es enorme. (2) Mate en 3: 35…Txg2+ 36.Rh1 Th2+ 37.Rg1 Th1#. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 29"]
+[Site "Titled Tue 2nd Apr Late"]
+[Date "2024.04.02"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Durarbayli, Vasif"]
+[Result "1-0"]
+[FEN "4rkrR/p4p2/1q6/5Np1/Qp1p2P1/2b5/P4PK1/8 w - - 0 39"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 29. Juegan las blancas y ganan. Nakamura, Hikaru – Durarbayli, Vasif, Titled Tue 2nd Apr Late 2024. Preguntas de repaso: (1) Dxe8+ también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (2) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 39. Rxg8+ $1 Kxg8 40. Qxe8+ Kh7 41. Qxf7+ Kh8 42. Qg7# { Mate en 4 contra la mejor defensa. Respuestas: (1) 39.Dxe8+ Rxe8 40.Txg8+ Rd7 41.Txg5 Da5 42.Th5 Dd5+ — motor Arkhos -6,8; la diferencia con Txg8+ es enorme. (2) Mate en 4: 39.Txg8+ Rxg8 40.Dxe8+ Rh7 41.Dxf7+ Rh8 42.Dg7#. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 30"]
+[Site "Titled Tue 30th Apr Early"]
+[Date "2024.04.30"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Christiansen, Johan-Sebastian"]
+[Result "1-0"]
+[FEN "8/5pk1/5p2/2r4p/7P/1P3QPb/P4R1K/1q6 w - - 0 41"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 30. Juegan las blancas y ganan. Nakamura, Hikaru – Christiansen, Johan-Sebastian, Titled Tue 30th Apr Early 2024. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) Rxh3 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 41. Qxf6+ $3 Kh7 42. Qxf7+ Kh8 43. Qf8+ Kh7 44. Rf7+ Kg6 45. Qg7# { Mate en 5 contra la mejor defensa. Respuestas: (1) Tras 41.Dxf6+, la otra defensa es Rg8: 41…Rg8 42.Dxf7+ Rh8 43.Df8+ Rh7 44.Tf7+ Rg6 45.Dg7# — mate en 4. (2) 41.Rxh3 Da1 42.Rh2 Tc1 43.b4 Td1 44.b5 Tb1 — motor Arkhos +0,2; la diferencia con Dxf6+ es enorme. (3) Mate en 5: 41.Dxf6+ Rh7 42.Dxf7+ Rh8 43.Df8+ Rh7 44.Tf7+ Rg6 45.Dg7#. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 31"]
+[Site "Titled Tue 1st Apr Late"]
+[Date "2025.04.01"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Le, Quang Liem"]
+[Result "1-0"]
+[FEN "3br3/1p3pk1/7R/p1p1p3/P2pP1PQ/3P4/1P3PK1/3q4 w - - 2 36"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 31. Juegan las blancas y ganan. Nakamura, Hikaru – Le, Quang Liem, Titled Tue 1st Apr Late 2025. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) Tg6+ también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 36. Rh7+ $3 Kg8 37. Rh8+ Kg7 38. Qh6# { Mate en 3 contra la mejor defensa. Respuestas: (1) Tras 36.Th7+, la otra defensa es Rf8: 36…Rf8 37.Th8+ Rg7 38.Dh6# — mate en 2. (2) 36.Tg6+ Rxg6 37.Dh3 c4 38.g5 Axg5 39.dxc4 De2 — motor Arkhos -8,5; la diferencia con Th7+ es enorme. (3) Mate en 3: 36.Th7+ Rg8 37.Th8+ Rg7 38.Dh6#. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 32"]
+[Site "Titled Tue 6th May Early"]
+[Date "2025.05.06"]
+[Round "?"]
+[White "Svane, Frederik"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "1r3rk1/2Nnpp2/B2p2p1/6B1/7p/P1b2P1P/1PP3P1/1K1RR3 b - - 0 23"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 32. Juegan las negras y ganan. Svane, Frederik – Nakamura, Hikaru, Titled Tue 6th May Early 2025. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) Axb2 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 23... Rxb2+ $3 24. Ka1 Rfb8 25. Bb5 R2xb5+ 26. Ka2 Rb2+ 27. Ka1 Rxc2# { Mate en 5 contra la mejor defensa. Respuestas: (1) Tras 23…Txb2+, la otra defensa es Rc1: 24.Rc1 Ta2 25.Rb1 Ta1# — mate en 2. (2) 23…Axb2 24.Txe7 Cc5 25.Ab5 Ac3 26.Ra2 Ce6 27.Txe6 — motor Arkhos +4,5; la diferencia con Txb2+ es enorme. (3) Mate en 5: 23…Txb2+ 24.Ra1 Tfb8 25.Ab5 T2xb5+ 26.Ra2 Tb2+ 27.Ra1 Txc2#. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 33"]
+[Site "Titled Tue 6th May Late"]
+[Date "2025.05.06"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Movahed, Sina"]
+[Result "1-0"]
+[FEN "2r2rk1/1p1b1ppp/p1n1pB2/3pP3/3q4/3B2P1/PP3P1P/R2QR1K1 w - - 0 19"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 33. Juegan las blancas y ganan. Nakamura, Hikaru – Movahed, Sina, Titled Tue 6th May Late 2025. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) Axg7 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 19. Bxh7+ $3 Kh8 20. Qh5 Qd1 21. Rexd1 Rfd8 22. Bg6+ Kg8 23. Qh7+ Kf8 24. Qh8# { Mate en 6 contra la mejor defensa. Respuestas: (1) Tras 19.Axh7+, la otra defensa es Rxh7: 19…Rxh7 20.Dh5+ Rg8 21.Dg5 Dg4 22.Dxg4 g5 23.Dxg5+ Rh7 — mate en 5. (2) 19.Axg7 Rxg7 20.De2 f5 21.Tad1 Db4 22.Tc1 Rh8 — motor Arkhos -4,9; la diferencia con Axh7+ es enorme. (3) Mate en 6: 19.Axh7+ Rh8 20.Dh5 Dd1 21.Texd1 Tfd8 22.Ag6+ Rg8 23.Dh7+ Rf8 24.Dh8#. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 34"]
+[Site "Titled Tue 8th Jul Early"]
+[Date "2025.07.08"]
+[Round "?"]
+[White "Oparin, G"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "2Q5/p6k/1p6/3p2P1/3b4/PP3q2/3B4/2R1K3 b - - 9 48"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 34. Juegan las negras y ganan. Oparin, G – Nakamura, Hikaru, Titled Tue 8th Jul Early 2025. Preguntas de repaso: (1) Df2+ también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (2) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 48... Bf2+ $3 49. Kf1 Be3+ 50. Ke1 Qf2+ 51. Kd1 Qxd2# { Mate en 4 contra la mejor defensa. Respuestas: (1) 48…Df2+ 49.Rd1 Df3+ 50.Rc2 De4+ 51.Rd1 — motor Arkhos +0,0; la diferencia con Af2+ es enorme. (2) Mate en 4: 48…Af2+ 49.Rf1 Ae3+ 50.Re1 Df2+ 51.Rd1 Dxd2#. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 35"]
+[Site "Titled Tue 18th Nov 2025"]
+[Date "2025.11.18"]
+[Round "?"]
+[White "Fedoseev, Vl3"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "6k1/1R1b1pp1/3P4/5q1p/P1Q5/5PBP/4r1PK/8 b - - 3 30"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 35. Juegan las negras y ganan. Fedoseev, Vl3 – Nakamura, Hikaru, Titled Tue 18th Nov 2025 2025. Preguntas de repaso: (1) Dxf3 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (2) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 30... Qxh3+ $3 31. Kg1 Qxg2# { Mate en 2 contra la mejor defensa. Respuestas: (1) 30…Dxf3 31.Dxe2 Dxe2 32.Txd7 Dd2 33.Te7 h4 34.Ae5 — motor Arkhos +0,2; la diferencia con Dxh3+ es enorme. (2) Mate en 2: 30…Dxh3+ 31.Rg1 Dxg2#. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 36"]
+[Site "2nd 3-0 Thu 22nd Jan 2026"]
+[Date "2026.01.22"]
+[Round "?"]
+[White "Martirosyan, Haik M"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "5bk1/p4p2/PpN4p/3b2p1/8/1Q4P1/1P1r2BP/R6K b - - 0 43"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 36. Juegan las negras y ganan. Martirosyan, Haik M – Nakamura, Hikaru, 2nd 3-0 Thu 22nd Jan 2026 2026. Preguntas de repaso: (1) Axb3 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (2) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 43... Bxg2+ $1 44. Kg1 Bc5+ 45. Nd4 Bxd4+ 46. Qe3 Bxe3# { Mate en 4 contra la mejor defensa. Respuestas: (1) 43…Axb3 44.Cxa7 Ac4 45.Ab7 Td7 46.Cc6 Ad5+ 47.Rg1 — motor Arkhos +1,9; la diferencia con Axg2+ es enorme. (2) Mate en 4: 43…Axg2+ 44.Rg1 Ac5+ 45.Cd4 Axd4+ 46.De3 Axe3#. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 37"]
+[Site "Titled Tue 25th Aug 2026"]
+[Date "2026.08.25"]
+[Round "?"]
+[White "Bharath, Subramaniyam H"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "2r4k/1R3p2/6p1/6n1/1P5P/PB3PP1/3r4/5R1K b - - 2 35"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 37. Juegan las negras y ganan. Bharath, Subramaniyam H – Nakamura, Hikaru, Titled Tue 25th Aug 2026 2026. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) Th2+ también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 35... Nxf3 $3 36. Rxf3 Rc1+ 37. Bd1 Rcxd1+ 38. Rf1 Rxf1# { Mate en 4 contra la mejor defensa. Respuestas: (1) Tras 35…Cxf3, la otra defensa es Tf2: 36.Tf2 Txf2 37.Axf7 Tc1# — mate en 2. (2) 35…Th2+ 36.Rxh2 Ce6 37.Txf7 Cd4 38.Ad5 Td8 39.Te1 — motor Arkhos +9,8; la diferencia con Cxf3 es enorme. (3) Mate en 4: 35…Cxf3 36.Txf3 Tc1+ 37.Ad1 Tcxd1+ 38.Tf1 Txf1#. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 38"]
+[Site "3rd 3-0 Thu 3rd Dec 2026"]
+[Date "2026.12.03"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Terry, R"]
+[Result "1-0"]
+[FEN "Q7/1R2bk2/2p1b3/2Pp1n1p/3P1QpP/6P1/5PK1/3qq3 w - - 0 50"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 38. Juegan las blancas y ganan. Nakamura, Hikaru – Terry, R, 3rd 3-0 Thu 3rd Dec 2026 2026. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) De8+ también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 50. Rxe7+ $3 Kxe7 51. Qg5+ Kf7 52. Qag8# { Mate en 3 contra la mejor defensa. Respuestas: (1) Tras 50.Txe7+, la otra defensa es Rf6: 50…Rf6 51.Dg5# — mate en 1. (2) 50.De8+ Rxe8 51.Db8+ Rf7 52.Txe7+ Cxe7 53.Df4+ Re8 — queda perdido; la diferencia con Txe7+ es enorme. (3) Mate en 3: 50.Txe7+ Rxe7 51.Dg5+ Rf7 52.Dag8#. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 39"]
+[Site "3rd 3-0 Thu 10th Dec 2026"]
+[Date "2026.12.10"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Maghsoodloo, Parham"]
+[Result "1-0"]
+[FEN "8/k7/1RP4p/p2N1p2/1p1n4/1Pr5/P2K4/8 w - - 1 55"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 39. Juegan las blancas y ganan. Nakamura, Hikaru – Maghsoodloo, Parham, 3rd 3-0 Thu 10th Dec 2026 2026. Preguntas de repaso: (1) Después de la jugada ganadora, el rival tiene otra defensa distinta a la de la línea principal. ¿Cuál es y cómo la refutas? (2) Cxb4 también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (3) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 55. Rb7+ $3 Ka6 56. Nc7# { Mate en 2 contra la mejor defensa. Respuestas: (1) Tras 55.Tb7+, la otra defensa es Ra8: 55…Ra8 56.Cb6# — mate en 1. (2) 55.Cxb4 Rxb6 56.Cd5+ Rc5 57.Cxc3 Cxc6 58.a3 Rd4 — motor Arkhos -2,2; la diferencia con Tb7+ es enorme. (3) Mate en 2: 55.Tb7+ Ra6 56.Cc7#. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 2 · Diagrama 40"]
+[Site "1st 3-0 Thu 17th Dec 2026"]
+[Date "2026.12.17"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Zhigalko, S"]
+[Result "1-0"]
+[FEN "5r2/1pq2Pk1/1p4p1/pP4Q1/5N2/P6P/2r3BK/8 w - - 0 49"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Diagrama 40. Juegan las blancas y ganan. Nakamura, Hikaru – Zhigalko, S, 1st 3-0 Thu 17th Dec 2026 2026. Preguntas de repaso: (1) De5+ también parece fuerte. ¿Por qué no basta? Calcula la mejor respuesta del rival. (2) ¿En cuántas jugadas es mate contra la mejor defensa? Escribe toda la línea. } 49. Qxg6+ $3 Kh8 50. Qh6# { Mate en 2 contra la mejor defensa. Respuestas: (1) 49.De5+ Dxe5 50.Rg3 g5 51.Rh2 Dxf4+ 52.Rh1 Df2 — queda perdido; la diferencia con Dxg6+ es enorme. (2) Mate en 2: 49.Dxg6+ Rh8 50.Dh6#. } 1-0

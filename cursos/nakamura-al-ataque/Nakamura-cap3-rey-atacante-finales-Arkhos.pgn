@@ -1,0 +1,259 @@
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 1"]
+[Site "13th Sigeman & Co"]
+[Date "2005.04.17"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Hillarp Persson, T"]
+[Result "1-0"]
+[FEN "8/3k4/6K1/3b1P1p/7P/6P1/8/8 w - - 0 84"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 1. Juegan las blancas. Nakamura, Hikaru – Hillarp Persson, T, 13th Sigeman & Co 2005. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) f6 parece una jugada natural. ¿Por qué es claramente peor que la jugada de rey? Calcula la línea. (3) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? (4) En la partida, ¿qué camino siguió el rey en las jugadas siguientes y qué atacó en cada paso? } 84. Kxh5 $1 { La jugada de rey que decide. Motor Arkhos: +7,6. } 84... Ke7 85. Kg5 Kf7 86. g4 Bf3 87. h5 Kg7 88. Kh4 Bd1 89. g5 Bc2 90. h6+ Kh7 91. Kg4 Bb1 92. Kf4 Bc2 93. Ke5 Bd3 94. Ke6 Bc4+ 95. Ke7 Bb3 96. f6 Kg6 97. f7 Bxf7 98. h7 Kxh7 99. Kxf7 Kh8 100. Kg6 { El rival abandonó. 1-0. Respuestas: (1) 84.Rxh5 Ae4 85.Rg6 Rd6 86.Rf6 Rd5 87.g4 Ad3 88.h5 — motor Arkhos +7,6. El rey de Nakamura va al frente. (2) 84.f6 Re8 85.Rxh5 Rf7 86.Rg5 Ac4 87.g4 Ad3 — motor Arkhos +0,5, frente a +7,6 con la jugada de rey. (3) La otra defensa es Ae4: 84…Ae4 85.Rg6 Re8 86.h5 Rf8 87.g4 Rg8 88.h6 Af3 — motor Arkhos +35,4. (4) Ruta del rey: Rxh5; Rg5; Rh4; Rg4; Rf4; Re5. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 2"]
+[Site "45th Biel GM"]
+[Date "2012.08.02"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Bologan, V"]
+[Result "1-0"]
+[FEN "8/4kn1P/8/3p1K2/4p3/8/2N2P2/8 w - - 6 49"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 2. Juegan las blancas. Nakamura, Hikaru – Bologan, V, 45th Biel GM 2012. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) Cb4 parece una jugada natural. ¿Por qué es claramente peor que la jugada de rey? Calcula la línea. (3) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? (4) En la partida, ¿qué camino siguió el rey en las jugadas siguientes y qué atacó en cada paso? } 49. Kg6 $1 { La jugada de rey que decide. Motor Arkhos: +7,2. } 49... Kf8 50. Kf6 Nh8 51. Nd4 Ke8 52. Kg7 Ke7 53. Kxh8 Kf8 54. Ne2 Kf7 55. Nc3 d4 56. Nxe4 d3 57. Nd2 Kf8 58. Nf3 { El rival abandonó. 1-0. Respuestas: (1) 49.Rg6 Ce5+ 50.Rg7 Cf7 51.Cd4 Re8 52.Rf6 Ch8 53.Cb5 — motor Arkhos +7,2. El rey de Nakamura va al frente. (2) 49.Cb4 Ch8 50.Cxd5+ Rf7 51.Cf4 Rg7 52.Cg6 Cxg6 — motor Arkhos +0,4, frente a +7,2 con la jugada de rey. (3) La otra defensa es Ce5+: 49…Ce5+ 50.Rg7 Cd7 51.Ce3 Cc5 52.Cxd5+ Rd6 53.Cc3 Re5 — motor Arkhos +33,8. (4) Ruta del rey: Rg6 (ataca caballo de f7); Rf6 (ataca caballo de f7); Rg7 (ataca caballo de h8); Rxh8. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 3"]
+[Site "FIDE World Blitz 2014"]
+[Date "2014.06.20"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Aronian, L"]
+[Result "1-0"]
+[FEN "8/8/4k1K1/1p1p4/p2P4/2P5/1P6/8 w - - 0 41"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 3. Juegan las blancas. Nakamura, Hikaru – Aronian, L, FIDE World Blitz 2014 2014. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) Rg7 también lleva el rey hacia delante. ¿Por qué esa casilla no sirve y la correcta sí? Calcula la línea. (3) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? (4) En la partida, ¿qué camino siguió el rey en las jugadas siguientes y qué atacó en cada paso? } 41. Kg5 $1 { La jugada de rey que decide. Motor Arkhos: +6,9. } 41... Kd6 42. Kf6 Kc6 43. Ke6 b4 44. cxb4 Kb5 45. Kxd5 Kxb4 46. Kc6 Kb3 47. Kd5 { El rival abandonó. 1-0. Respuestas: (1) 41.Rg5 Re7 42.Rf5 Rd6 43.Rf6 Rc6 44.Re6 Rc7 45.Rxd5 — motor Arkhos +6,9. El rey de Nakamura va al frente. (2) 41.Rg7 Rf5 42.Rf7 Re4 43.Re6 b4 44.cxb4 Rxd4 — motor Arkhos +0,0, frente a +6,9 con la jugada de rey. (3) La otra defensa es Rd7: 41…Rd7 42.Rf6 Rd6 43.Rf5 Rd7 44.Re5 Rc7 45.Rxd5 Rb6 — motor Arkhos +7,7. (4) Ruta del rey: Rg5; Rf6; Re6 (ataca peón de d5); Rxd5; Rc6; Rd5. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 4"]
+[Site "Ultimate Blitz Challenge"]
+[Date "2016.04.29"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "So, W"]
+[Result "1-0"]
+[FEN "8/r5k1/6p1/2PRK1P1/5R2/8/8/4r3 w - - 1 54"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 4. Juegan las blancas. Nakamura, Hikaru – So, W, Ultimate Blitz Challenge 2016. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) Te4 parece una jugada natural. ¿Por qué es claramente peor que la jugada de rey? Calcula la línea. (3) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? (4) En la partida, ¿qué camino siguió el rey en las jugadas siguientes y qué atacó en cada paso? } 54. Kd6 $1 { La jugada de rey que decide. Motor Arkhos: +4,7. } 54... Ra8 55. c6 Rd8+ 56. Kc5 Rc8 57. Rd7+ Kg8 58. c7 Rc1+ 59. Kb6 Rb1+ 60. Kc6 { El rival abandonó. 1-0. Respuestas: (1) 54.Rd6 Te8 55.Tf6 Ta5 56.Rc6 Ta6+ 57.Rd7 Taa8 58.Tdd6 — motor Arkhos +4,7. El rey de Nakamura va al frente. (2) 54.Te4 Te7+ 55.Rd6 T1xe4 56.c6 Rf7 57.Td2 T4e6+ — motor Arkhos -5,9, frente a +4,7 con la jugada de rey. (3) La otra defensa es Te8: 54…Te8 55.Tf6 Ta5 56.Rc6 Ta6+ 57.Rd7 Taa8 58.Tdd6 Tad8+ — motor Arkhos +4,7. (4) Ruta del rey: Rd6; Rc5; Rb6; Rc6. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 5"]
+[Site "Champions Showdown Blitz"]
+[Date "2016.11.14"]
+[Round "?"]
+[White "Caruana, F"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "3r4/8/8/p4pkp/1p3P2/1P1pK1P1/P2R4/8 b - - 0 48"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 5. Juegan las negras. Caruana, F – Nakamura, Hikaru, Champions Showdown Blitz 2016. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) Rh6 también lleva el rey hacia delante. ¿Por qué esa casilla no sirve y la correcta sí? Calcula la línea. (3) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? (4) En la partida, ¿qué camino siguió el rey en las jugadas siguientes y qué atacó en cada paso? } 48... Kg4 $1 { La jugada de rey que decide. Motor Arkhos: -6,3. } 49. Kf2 h4 50. gxh4 Kxf4 51. h5 Ke4 52. Rd1 Rh8 53. Rh1 Kd4 54. h6 Kc3 55. Rc1+ Kb2 56. Rc6 { El rival abandonó. 0-1. Respuestas: (1) 48…Rg4 49.Rf2 Td6 50.Rg2 h4 51.gxh4 Rxf4 52.Rf2 Re4 — motor Arkhos -6,3. El rey de Nakamura va al frente. (2) 48…Rh6 49.Txd3 Txd3+ 50.Rxd3 h4 51.gxh4 Rh5 52.Rc4 — motor Arkhos +0,0, frente a -6,3 con la jugada de rey. (3) La otra defensa es Td1: 49.Td1 d2 50.Rf2 Td6 51.Rg2 Td3 52.Rf2 Tf3+ 53.Re2 — motor Arkhos -6,5. (4) Ruta del rey: Rg4 (ataca peón de g3, peón de f4); Rxf4; Re4; Rd4; Rc3 (ataca peón de b3); Rb2 (ataca torre de c1, peón de a2, peón de b3). } 0-1
+
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 6"]
+[Site "GCT Blitz YourNextMove"]
+[Date "2018.06.15"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Aronian, L"]
+[Result "1-0"]
+[FEN "1n6/1Pk5/8/2Np4/3P1K2/8/8/8 w - - 7 66"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 6. Juegan las blancas. Nakamura, Hikaru – Aronian, L, GCT Blitz YourNextMove 2018. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) Ce6+ parece una jugada natural. ¿Por qué es claramente peor que la jugada de rey? Calcula la línea. (3) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? (4) En la partida, ¿qué camino siguió el rey en las jugadas siguientes y qué atacó en cada paso? } 66. Ke5 $1 { La jugada de rey que decide. Motor Arkhos: +33,7. } 66... Kc6 67. Ke6 Kc7 68. Kxd5 Nc6 69. Ke4 Kb6 70. d5 Nb8 71. Kd4 Kc7 72. Kc4 Kd6 73. Kd4 Kc7 74. Ke5 Kb6 75. Kd6 { El rival abandonó. 1-0. Respuestas: (1) 66.Re5 Rc6 67.Re6 Rc7 68.Rxd5 Cc6 69.Re4 Ca5 70.d5 — motor Arkhos +33,7. El rey de Nakamura va al frente. (2) 66.Ce6+ Rxb7 67.Cd8+ Rc7 68.Re5 Rd7 69.Rxd5 Ca6 — motor Arkhos +0,0, frente a +33,7 con la jugada de rey. (3) La otra defensa es Cc6+: 66…Cc6+ 67.Rxd5 Cb4+ 68.Re6 Rb8 69.d5 Ra7 70.Rd6 Rb8 — motor Arkhos +34,1. (4) Ruta del rey: Re5 (ataca peón de d5); Re6 (ataca peón de d5); Rxd5; Re4; Rd4; Rc4. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 7"]
+[Site "Speed 5m+1spm 2018"]
+[Date "2018.12.02"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "So, W"]
+[Result "1-0"]
+[FEN "4k3/R7/pr2Pn2/3K1p2/5P2/B7/8/8 w - - 1 61"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 7. Juegan las blancas. Nakamura, Hikaru – So, W, Speed 5m+1spm 2018 2018. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) Rc5 también lleva el rey hacia delante. ¿Por qué esa casilla no sirve y la correcta sí? Calcula la línea. (3) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? (4) En la partida, ¿qué camino siguió el rey en las jugadas siguientes y qué atacó en cada paso? } 61. Ke5 $1 { La jugada de rey que decide. Motor Arkhos: +6,4. } 61... Ng4+ 62. Kxf5 Ne3+ 63. Ke5 Nc4+ 64. Kf6 { El rival abandonó. 1-0. Respuestas: (1) 61.Re5 Cg4+ 62.Rxf5 Ce3+ 63.Rf6 Rd8 64.Rf7 Cf5 65.e7+ — motor Arkhos +6,4. El rey de Nakamura va al frente. (2) 61.Rc5 Txe6 62.Ab2 Te7 63.Txa6 Cg4 64.Ad4 Rf7 — motor Arkhos +0,0, frente a +6,4 con la jugada de rey. (3) La otra defensa es Rd8: 61…Rd8 62.Rxf6 Rc8 63.Rxf5 Rb8 64.Td7 Rc8 65.Ad6 Tb5+ — motor Arkhos +33,9. (4) Ruta del rey: Re5 (ataca peón de f5, caballo de f6); Rxf5 (ataca caballo de g4); Re5; Rf6. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 8"]
+[Site "PRO League Group Stage"]
+[Date "2019.02.20"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Adly, A"]
+[Result "1-0"]
+[FEN "k7/8/3Kp3/PRBbP3/8/8/2r5/8 w - - 9 86"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 8. Juegan las blancas. Nakamura, Hikaru – Adly, A, PRO League Group Stage 2019. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) a6 parece una jugada natural. ¿Por qué es claramente peor que la jugada de rey? Calcula la línea. (3) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? } 86. Kc7 $1 { La jugada de rey que decide. Motor Arkhos: +36,0. } 86... Bb7 87. a6 Rxc5+ 88. Rxc5 Bxa6 89. Ra5 Ka7 90. Ra3 { El rival abandonó. 1-0. Respuestas: (1) 86.Rc7 Txc5+ 87.Txc5 Ra7 88.Txd5 exd5 89.e6 Ra6 90.Rc6 — motor Arkhos +36,0. El rey de Nakamura va al frente. (2) 86.a6 Tc3 87.Tb4 Tb3 88.Th4 Tb8 89.Rc7 Af3 — motor Arkhos +0,5, frente a +36,0 con la jugada de rey. (3) La otra defensa es Txc5+: 86…Txc5+ 87.Txc5 Ra7 88.Txd5 exd5 89.e6 Ra6 90.Rc6 Rxa5 — motor Arkhos mate. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 9"]
+[Site "Speed 2019"]
+[Date "2019.10.01"]
+[Round "?"]
+[White "Dobrov, V"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "8/8/8/1B6/6p1/4p1k1/4Kn2/8 b - - 1 87"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 9. Juegan las negras. Dobrov, V – Nakamura, Hikaru, Speed 2019 2019. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) Cd1 parece una jugada natural. ¿Por qué es claramente peor que la jugada de rey? Calcula la línea. (3) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? } 87... Kf4 $1 { La jugada de rey que decide. Motor Arkhos: -35,5. } 88. Bc6 g3 89. Bh1 Ng4 90. Bg2 Ne5 91. Bh3 Nf7 92. Bg2 Ng5 93. Kd3 Nf3 94. Ke2 Nh4 95. Kd3 Nxg2 { El rival abandonó. 0-1. Respuestas: (1) 87…Rf4 88.Re1 Ce4 89.Aa6 g3 90.Af1 Cd2 91.Ag2 Cf3+ — motor Arkhos -35,5. El rey de Nakamura va al frente. (2) 87…Cd1 88.Ad7 Rf4 89.Rxd1 g3 90.Ac6 Re5 91.Re2 — motor Arkhos -0,4, frente a -35,5 con la jugada de rey. (3) La otra defensa es Re1: 88.Re1 Ce4 89.Af1 Cd2 90.Ag2 Cf3+ 91.Re2 Ch4 92.Ah1 — motor Arkhos -35,8. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 10"]
+[Site "Saint Louis Blitz 2021"]
+[Date "2021.08.15"]
+[Round "?"]
+[White "Xiong, Jeffery"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "8/8/2p2p1K/1p3k2/1PpP4/p1P2P2/P7/8 b - - 1 49"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 10. Juegan las negras. Xiong, Jeffery – Nakamura, Hikaru, Saint Louis Blitz 2021 2021. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) Re6 también lleva el rey hacia delante. ¿Por qué esa casilla no sirve y la correcta sí? Calcula la línea. (3) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? (4) En la partida, ¿qué camino siguió el rey en las jugadas siguientes y qué atacó en cada paso? } 49... Kf4 $1 { La jugada de rey que decide. Motor Arkhos: -6,4. } 50. Kg6 Kxf3 51. Kxf6 Ke4 52. Ke6 Kd3 53. Kd6 Kxc3 { El rival abandonó. 0-1. Respuestas: (1) 49…Rf4 50.Rg6 Rxf3 51.Rxf6 Re4 52.Re6 Rd3 53.Rd7 Rxc3 — motor Arkhos -6,4. El rey de Nakamura va al frente. (2) 49…Re6 50.Rg6 Re7 51.f4 Re6 52.f5+ Rd5 53.Rxf6 — motor Arkhos +6,8, frente a -6,4 con la jugada de rey. (3) La otra defensa es Rh5: 50.Rh5 Rxf3 51.Rh4 Re3 52.Rg3 Rd2 53.Rf4 Rxc3 54.Rf5 — motor Arkhos -7,5. (4) Ruta del rey: Rf4 (ataca peón de f3); Rxf3; Re4 (ataca peón de d4); Rd3 (ataca peón de c3, peón de d4); Rxc3 (ataca peón de b4, peón de d4). } 0-1
+
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 11"]
+[Site "Titled Tuesday 23rd Nov"]
+[Date "2021.11.23"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Pichot, A"]
+[Result "1-0"]
+[FEN "8/k1p4p/2K3p1/5p2/5P2/6P1/7P/8 w - - 0 47"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 11. Juegan las blancas. Nakamura, Hikaru – Pichot, A, Titled Tuesday 23rd Nov 2021. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) h3 parece una jugada natural. ¿Por qué es claramente peor que la jugada de rey? Calcula la línea. (3) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? (4) En la partida, ¿qué camino siguió el rey en las jugadas siguientes y qué atacó en cada paso? } 47. Kxc7 $1 { La jugada de rey que decide. Motor Arkhos: +7,2. } 47... h6 48. Kd6 Kb6 49. Ke6 { El rival abandonó. 1-0. Respuestas: (1) 47.Rxc7 Ra6 48.Rd6 Ra7 49.Re7 Rb7 50.Rf6 Rc7 51.Rg7 — motor Arkhos +7,2. El rey de Nakamura va al frente. (2) 47.h3 Rb8 48.Rd5 Rc8 49.Re6 h5 50.h4 c6 — motor Arkhos -3,9, frente a +7,2 con la jugada de rey. (3) La otra defensa es Ra6: 47…Ra6 48.Rd6 Rb5 49.Re5 Rb6 50.Rf6 Rc5 51.Rg7 Rd5 — motor Arkhos +7,3. (4) Ruta del rey: Rxc7; Rd6; Re6 (ataca peón de f5). } 1-0
+
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 12"]
+[Site "Rapid Wk3 Swiss"]
+[Date "2022.02.27"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "So, W"]
+[Result "1-0"]
+[FEN "5k2/8/8/4KBp1/2R3P1/7r/n7/8 w - - 0 52"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 12. Juegan las blancas. Nakamura, Hikaru – So, W, Rapid Wk3 Swiss 2022. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) Tc8+ parece una jugada natural. ¿Por qué es claramente peor que la jugada de rey? Calcula la línea. (3) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? (4) En la partida, ¿qué camino siguió el rey en las jugadas siguientes y qué atacó en cada paso? } 52. Kf6 $1 { La jugada de rey que decide. Motor Arkhos: +6,3. } 52... Re3 53. Rc8+ Re8 54. Rc4 Re3 55. Rc8+ Re8 56. Rc7 Re3 57. Rh7 Kg8 58. Rh2 Nc3 59. Be6+ Rxe6+ 60. Kxe6 Kg7 61. Kf5 Nd5 62. Kxg5 Ne7 63. Ra2 Kf7 64. Ra7 Ke6 65. Rxe7+ Kxe7 66. Kg6 { El rival abandonó. 1-0. Respuestas: (1) 52.Rf6 Te3 53.Ae4 Tc3 54.Ta4 Re8 55.Af5 Rd8 56.Ta8+ — motor Arkhos +6,3. El rey de Nakamura va al frente. (2) 52.Tc8+ Re7 53.Tc7+ Rd8 54.Td7+ Re8 55.Rf6 Cc3 — motor Arkhos +0,5, frente a +6,3 con la jugada de rey. (3) La otra defensa es Tc3: 52…Tc3 53.Td4 Tc6+ 54.Ae6 Txe6+ 55.Rxe6 Rg7 56.Rf5 Rf7 — motor Arkhos +7,2. (4) Ruta del rey: Rf6 (ataca peón de g5); Rxe6; Rf5 (ataca peón de g5); Rxg5; Rg6. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 13"]
+[Site "Titled Tue 3rd May Early"]
+[Date "2022.05.03"]
+[Round "?"]
+[White "Kozak, Antoni"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "7r/4R3/3p3r/2pPnp2/2k2N1p/4P2K/2R2P2/8 b - - 1 40"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 13. Juegan las negras. Kozak, Antoni – Nakamura, Hikaru, Titled Tue 3rd May Early 2022. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) Rb5 también lleva el rey hacia delante. ¿Por qué esa casilla no sirve y la correcta sí? Calcula la línea. (3) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? (4) En la partida, ¿qué camino siguió el rey en las jugadas siguientes y qué atacó en cada paso? } 40... Kb3 $1 { La jugada de rey que decide. Motor Arkhos: -2,0. } 41. Rc1 Kb2 42. Rg1 R6h7 43. Re6 Nf3 44. Rgg6 Ne5 45. Rg5 Nf7 46. Rxf5 c4 47. Ref6 Nh6 48. Rg5 Rd7 49. Rgg6 Nf7 50. Rg7 Ne5 51. Rxd7 Nxd7 52. Rxd6 Ne5 53. Rb6+ Ka3 54. d6 c3 55. Rb7 c2 56. Rc7 Kb2 57. Ne2 Rd8 58. Rb7+ Ka3 59. Rc7 Kb2 60. Rb7+ { La partida siguió. 0-1. Respuestas: (1) 40…Rb3 41.Tc1 T6h7 42.Te6 Rb2 43.Tf1 Td8 44.Tf6 Tf7 — motor Arkhos -2,0. El rey de Nakamura va al frente. (2) 40…Rb5 41.Tb7+ Ra6 42.Tb3 Cc4 43.Txc4 Ra5 44.Tc1 — motor Arkhos pierde, frente a -2,0 con la jugada de rey. (3) La otra defensa es Td2: 41.Td2 T6h7 42.Te6 Td7 43.Cg6 Cf3 44.Td3+ Rc2 45.Ta3 — motor Arkhos -2,1. (4) Ruta del rey: Rb3 (ataca torre de c2); Rb2 (ataca torre de c1); Ra3; Rb2; Ra3; Rb2. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 14"]
+[Site "Titled Tue 12th Jul Early"]
+[Date "2022.07.12"]
+[Round "?"]
+[White "Jobava, Ba"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "2n5/8/P6p/2K5/4k2P/8/4Np2/8 b - - 1 60"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 14. Juegan las negras. Jobava, Ba – Nakamura, Hikaru, Titled Tue 12th Jul Early 2022. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) Rf5 también lleva el rey hacia delante. ¿Por qué esa casilla no sirve y la correcta sí? Calcula la línea. (3) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? (4) En la partida, ¿qué camino siguió el rey en las jugadas siguientes y qué atacó en cada paso? } 60... Kf3 $1 { La jugada de rey que decide. Motor Arkhos: -35,7. } 61. Nd4+ Kf4 { El rival abandonó. 0-1. Respuestas: (1) 60…Rf3 61.Cd4+ Rf4 62.Ce6+ Rg4 63.Rc6 f1=D 64.Rb7 Dc4 — motor Arkhos -35,7. El rey de Nakamura va al frente. (2) 60…Rf5 61.Cg3+ Rg4 62.Cf1 Rxh4 63.Rc6 Rg4 64.Rc7 — motor Arkhos +0,0, frente a -35,7 con la jugada de rey. (3) La otra defensa es Cc3: 61.Cc3 f1=D 62.Cb5 Da1 63.Rb4 Dxa6 64.h5 Rg4 65.Ca3 — motor Arkhos -36,3. (4) Ruta del rey: Rf3 (ataca caballo de e2); Rf4. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 15"]
+[Site "Titled Tue 20th Sep Early"]
+[Date "2022.09.20"]
+[Round "?"]
+[White "Bluebaum, M"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "2r5/8/8/8/3Rp3/3kPpK1/5P2/8 b - - 39 67"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 15. Juegan las negras. Bluebaum, M – Nakamura, Hikaru, Titled Tue 20th Sep Early 2022. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) Rc3 también lleva el rey hacia delante. ¿Por qué esa casilla no sirve y la correcta sí? Calcula la línea. (3) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? (4) En la partida, ¿qué camino siguió el rey en las jugadas siguientes y qué atacó en cada paso? } 67... Ke2 $1 { La jugada de rey que decide. Motor Arkhos: -5,3. } 68. Rxe4 Rg8+ 69. Kf4 Kxf2 70. Ra4 Kg2 71. e4 f2 72. Ra2 Kg1 73. Ra1+ f1=Q+ 74. Rxf1+ Kxf1 75. e5 Ke2 76. Ke4 Re8 77. Kd5 Ke3 78. e6 Kf4 79. Kd6 Kf5 80. e7 Kf6 81. Kd7 Rxe7+ 82. Kd6 Re5 83. Kd7 Re6 84. Kd8 Re7 85. Kc8 Ke6 86. Kb8 Kd6 87. Ka8 { La partida siguió. 0-1. Respuestas: (1) 67…Re2 68.Txe4 Tg8+ 69.Rf4 Rxf2 70.Te6 Re2 71.Ta6 Tf8+ — motor Arkhos -5,3. El rey de Nakamura va al frente. (2) 67…Rc3 68.Txe4 Rd2 69.Rxf3 Ta8 70.Td4+ Re1 71.Tf4 — motor Arkhos +5,3, frente a -5,3 con la jugada de rey. (3) La otra defensa es Rf4: 68.Rf4 Rxf2 69.Rxe4 Te8+ 70.Rd3 Txe3+ 71.Rd2 Te2+ 72.Rd3 — motor Arkhos -5,3. (4) Ruta del rey: Re2 (ataca peón de f2, peón de e3); Rxf2 (ataca peón de e3); Rg2; Rg1; Rxf1; Re2. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 16"]
+[Site "Titled Tue 14th Mar Early"]
+[Date "2023.03.14"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Firouzja, Alireza"]
+[Result "1-0"]
+[FEN "3R4/6pk/5nN1/5P1K/r6P/5P2/8/8 w - - 1 64"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 16. Juegan las blancas. Nakamura, Hikaru – Firouzja, Alireza, Titled Tue 14th Mar Early 2023. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? (3) En la partida, ¿qué camino siguió el rey en las jugadas siguientes y qué atacó en cada paso? } 64. Kg5 $1 { La jugada de rey que decide. Motor Arkhos: +3,3. } 64... Ng8 65. Nf8+ Kh8 66. f4 Ra1 67. Kg4 Nf6+ 68. Kf3 Ra3+ 69. Ke2 Ng8 70. Kf2 Ra2+ 71. Kg3 Ra3+ 72. Kg2 Ra5 73. Kg3 Rxf5 74. Ne6 Kh7 75. Ng5+ Kh8 76. h5 Rf6 77. Kg4 Ra6 78. Rb8 Rc6 79. Kf5 Rf6+ 80. Ke5 Ra6 81. f5 Ra5+ 82. Ke6 Ra6+ 83. Kd5 Ra5+ { La partida siguió. 1-0. Respuestas: (1) 64.Rg5 Cg8 65.Cf8+ Rh8 66.Ce6 Ta7 67.Te8 Rh7 68.Cf8+ — motor Arkhos +3,3. El rey de Nakamura va al frente. (2) La otra defensa es Ce8: 64…Ce8 65.Txe8 Ta8 66.Cf8+ Rg8 67.Txa8 Rf7 68.Ce6 Re7 — motor Arkhos +49,0. (3) Ruta del rey: Rg5 (ataca caballo de f6); Rg4; Rf3; Re2; Rf2; Rg3. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 17"]
+[Site "Titled Tue 19th Sep Early"]
+[Date "2023.09.19"]
+[Round "?"]
+[White "Bryakin, M"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "8/8/5pp1/7p/2R3kP/r5P1/5K2/8 b - - 1 98"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 17. Juegan las negras. Bryakin, M – Nakamura, Hikaru, Titled Tue 19th Sep Early 2023. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) Rf5 también lleva el rey hacia delante. ¿Por qué esa casilla no sirve y la correcta sí? Calcula la línea. (3) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? (4) En la partida, ¿qué camino siguió el rey en las jugadas siguientes y qué atacó en cada paso? } 98... Kh3 $1 { La jugada de rey que decide. Motor Arkhos: -6,7. } 99. Rc6 Rxg3 100. Rxf6 Kxh4 101. Rf4+ Rg4 102. Rf6 Kg5 103. Ra6 h4 104. Kf3 Rg3+ 105. Kf2 Kh5 106. Ra5+ g5 107. Ra4 Rb3 { El rival abandonó. 0-1. Respuestas: (1) 98…Rh3 99.Tc1 Txg3 100.Th1+ Rg4 101.Re2 g5 102.Rf2 Tf3+ — motor Arkhos -6,7. El rey de Nakamura va al frente. (2) 98…Rf5 99.Rg2 Re5 100.Tc8 Tb3 101.Rh3 g5 102.hxg5 — motor Arkhos -0,0, frente a -6,7 con la jugada de rey. (3) La otra defensa es Tc1: 99.Tc1 Txg3 100.Th1+ Rg4 101.Rf1 g5 102.Rf2 Tf3+ 103.Rg2 — motor Arkhos -6,8. (4) Ruta del rey: Rh3 (ataca peón de g3, peón de h4); Rxh4; Rg5 (ataca torre de f6); Rh5. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 18"]
+[Site "Titled Tue 30th Jan Late"]
+[Date "2024.01.30"]
+[Round "?"]
+[White "Nakamura, Hikaru"]
+[Black "Duda, J"]
+[Result "1-0"]
+[FEN "7r/2R5/1p1p1nPk/p2Pp3/P1P3KN/1P6/8/8 w - - 1 80"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 18. Juegan las blancas. Nakamura, Hikaru – Duda, J, Titled Tue 30th Jan Late 2024. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) Rg3 también lleva el rey hacia delante. ¿Por qué esa casilla no sirve y la correcta sí? Calcula la línea. (3) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? (4) En la partida, ¿qué camino siguió el rey en las jugadas siguientes y qué atacó en cada paso? } 80. Kf5 $1 { La jugada de rey que decide. Motor Arkhos: +4,9. } 80... Nh5 81. Rf7 Ng7+ 82. Kg4 e4 83. Re7 Rf8 84. Rxe4 Rf2 85. Re3 Rb2 86. Rh3 Ne8 87. Kf5 Ng7+ 88. Kf6 Nh5+ 89. Ke7 Kg5 90. Nf3+ Kxg6 91. Nd4 Nf4 92. Rg3+ Kh5 93. Kxd6 Rd2 94. Ne6 Nd3 95. Rxd3 Rxd3 96. Nf4+ { El rival abandonó. 1-0. Respuestas: (1) 80.Rf5 Ch5 81.Te7 e4 82.Rxe4 Rg5 83.Cf3+ Rxg6 84.Te6+ — motor Arkhos +4,9. El rey de Nakamura va al frente. (2) 80.Rg3 Rg5 81.Cf3+ Rf5 82.g7 Ce4+ 83.Rg2 Tg8 — motor Arkhos +0,1, frente a +4,9 con la jugada de rey. (3) La otra defensa es Ce8: 80…Ce8 81.Tf7 b5 82.axb5 Cg7+ 83.Rf6 Ch5+ 84.Re7 e4 — motor Arkhos +5,2. (4) Ruta del rey: Rf5 (ataca peón de e5, caballo de f6); Rg4; Rf5; Rf6 (ataca caballo de g7); Re7 (ataca peón de d6); Rxd6. } 1-0
+
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 19"]
+[Site "Titled Tue 17th Dec Early"]
+[Date "2024.12.17"]
+[Round "?"]
+[White "Naroditsky, D"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "8/4Bp2/4p1p1/3r4/5PPP/kp1NK3/p1r5/R7 b - - 6 57"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 19. Juegan las negras. Naroditsky, D – Nakamura, Hikaru, Titled Tue 17th Dec Early 2024. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) Tdc5 parece una jugada natural. ¿Por qué es claramente peor que la jugada de rey? Calcula la línea. (3) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? (4) En la partida, ¿qué camino siguió el rey en las jugadas siguientes y qué atacó en cada paso? } 57... Ka4 $1 { La jugada de rey que decide. Motor Arkhos: -5,0. } 58. Nb4 Rc3+ 59. Ke2 Rd4 60. Nxa2 bxa2 61. Rxa2+ Kb5 62. Bg5 Rh3 63. Rb2+ Rb4 64. Rxb4+ Kxb4 65. Kf2 f5 66. gxf5 exf5 67. Kg2 Rd3 68. Bf6 Kc4 69. Kf2 Kd5 { El rival abandonó. 0-1. Respuestas: (1) 57…Ra4 58.Af6 Rb5 59.g5 Th2 60.Re4 Td2 61.Cb2 Tc5 — motor Arkhos -5,0. El rey de Nakamura va al frente. (2) 57…Tdc5 58.Axc5+ Ra4 59.Ad4 Tg2 60.g5 Tg3+ 61.Re4 — motor Arkhos +4,5, frente a -5,0 con la jugada de rey. (3) La otra defensa es Af6: 58.Af6 Rb5 59.Td1 Th2 60.h5 gxh5 61.gxh5 Thxh5 62.Aa1 — motor Arkhos -5,3. (4) Ruta del rey: Ra4; Rb5; Rxb4; Rc4; Rd5. } 0-1
+
+[Event "Nakamura al ataque · Capítulo 3 · Modelo 20"]
+[Site "FIDE World Rapid Team"]
+[Date "2025.06.13"]
+[Round "?"]
+[White "Svane, Frederik"]
+[Black "Nakamura, Hikaru"]
+[Result "0-1"]
+[FEN "4R3/8/8/8/1p2k3/1P6/1KP1p3/6r1 b - - 1 58"]
+[SetUp "1"]
+[Annotator "Arkhos Chess · motor Arkhos"]
+
+{ Modelo 20. Juegan las negras. Svane, Frederik – Nakamura, Hikaru, FIDE World Rapid Team 2025. El rey como pieza de ataque en el final. Preguntas de repaso: (1) Encuentra la jugada de rey que decide el final y explica su idea. (2) Rd5 también lleva el rey hacia delante. ¿Por qué esa casilla no sirve y la correcta sí? Calcula la línea. (3) Después de la jugada de rey, el rival tenía otra defensa distinta a la de la partida. ¿Cuál es y cómo se gana contra ella? (4) En la partida, ¿qué camino siguió el rey en las jugadas siguientes y qué atacó en cada paso? } 58... Kf3 $1 { La jugada de rey que decide. Motor Arkhos: -5,3. } 59. Rf8+ Ke3 60. Re8+ Kf2 61. Rf8+ Ke1 62. c3 Rf1 63. Re8 Kf2 64. cxb4 e1=Q 65. Rxe1 Rxe1 66. Kc3 Ke3 67. b5 Ke4 { El rival abandonó. 0-1. Respuestas: (1) 58…Rf3 59.Tf8+ Re3 60.Te8+ Rf2 61.Tf8+ Re1 62.Tb8 Tf1 — motor Arkhos -5,3. El rey de Nakamura va al frente. (2) 58…Rd5 59.Txe2 Rc5 60.Te5+ Rb6 61.Te4 Rb5 62.Ra2 — motor Arkhos +0,0, frente a -5,3 con la jugada de rey. (3) La otra defensa es c3: 59.c3 e1=D 60.Txe1 Txe1 61.cxb4 Re4 62.Rc3 Tc1+ 63.Rd2 — motor Arkhos -5,4. (4) Ruta del rey: Rf3; Re3; Rf2; Re1; Rf2; Re3. } 0-1
